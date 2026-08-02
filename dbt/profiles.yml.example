@@ -1,0 +1,11 @@
+# Copy to ~/.dbt/profiles.yml (or set DBT_PROFILES_DIR) to run these models
+# against the same local DuckDB warehouse the Python pipeline builds.
+# In production this profile would point at the Fabric Warehouse SQL
+# endpoint instead - the model SQL does not change.
+pricing_promotion_effectiveness_engine:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: ../data/processed/pricing_engine.duckdb
+      threads: 4

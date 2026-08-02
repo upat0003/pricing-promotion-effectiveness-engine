@@ -1,0 +1,301 @@
+campaign_id,promotion_id,customer_id,group,channel,exposed_date,opened_flag,clicked_flag,customer_loyalty_tier,customer_age_band,customer_region,purchased_flag,purchase_amount
+CMP-00001,PROMO-00014,CUS-000356,control,,,,,Bronze,35-44,NSW,False,0.0
+CMP-00001,PROMO-00014,CUS-003605,control,,,,,Silver,55-64,NSW,False,0.0
+CMP-00001,PROMO-00014,CUS-004932,treatment,In-Store Signage,2025-10-02,False,False,Bronze,25-34,VIC,False,0.0
+CMP-00001,PROMO-00014,CUS-001285,treatment,Email,2025-10-02,False,False,Silver,25-34,TAS,False,0.0
+CMP-00001,PROMO-00014,CUS-002590,treatment,Email,2025-10-02,False,False,Bronze,65+,TAS,False,0.0
+CMP-00001,PROMO-00014,CUS-002653,control,,,,,Bronze,18-24,ACT,False,0.0
+CMP-00001,PROMO-00014,CUS-004414,treatment,In-Store Signage,2025-10-02,False,False,Gold,18-24,WA,False,0.0
+CMP-00001,PROMO-00014,CUS-003829,control,,,,,Bronze,35-44,TAS,False,0.0
+CMP-00001,PROMO-00014,CUS-003384,treatment,In-Store Signage,2025-10-02,True,False,Bronze,,WA,False,0.0
+CMP-00001,PROMO-00014,CUS-004024,control,,,,,Bronze,55-64,ACT,False,0.0
+CMP-00001,PROMO-00014,CUS-001037,control,,,,,Gold,35-44,QLD,False,0.0
+CMP-00001,PROMO-00014,CUS-005149,control,,,,,Bronze,45-54,TAS,False,0.0
+CMP-00001,PROMO-00014,CUS-004988,control,,,,,Bronze,35-44,VIC,False,0.0
+CMP-00001,PROMO-00014,CUS-005864,control,,,,,Bronze,55-64,NSW,False,0.0
+CMP-00001,PROMO-00014,CUS-000609,control,,,,,Silver,25-34,NSW,False,0.0
+CMP-00001,PROMO-00014,CUS-005812,treatment,Email,2025-10-02,False,False,Gold,18-24,TAS,True,19.98
+CMP-00001,PROMO-00014,CUS-003246,control,,,,,Silver,,ACT,False,0.0
+CMP-00001,PROMO-00014,CUS-001785,treatment,App Push,2025-10-02,True,True,Bronze,25-34,QLD,True,13.17
+CMP-00001,PROMO-00014,CUS-005436,control,,,,,Gold,65+,NSW,True,13.24
+CMP-00001,PROMO-00014,CUS-005694,treatment,Email,2025-10-02,True,False,Silver,55-64,NSW,False,0.0
+CMP-00001,PROMO-00014,CUS-004333,control,,,,,Bronze,55-64,VIC,False,0.0
+CMP-00001,PROMO-00014,CUS-003325,treatment,Email,2025-10-02,True,False,Bronze,65+,NSW,True,6.92
+CMP-00001,PROMO-00014,CUS-003971,control,,,,,Gold,55-64,NSW,True,28.9
+CMP-00001,PROMO-00014,CUS-002904,treatment,App Push,2025-10-02,True,True,Bronze,18-24,NSW,False,0.0
+CMP-00001,PROMO-00014,CUS-003755,treatment,Email,2025-10-02,False,False,Bronze,35-44,NSW,False,0.0
+CMP-00001,PROMO-00014,CUS-005483,control,,,,,Bronze,45-54,WA,False,0.0
+CMP-00001,PROMO-00014,CUS-000918,treatment,Email,2025-10-02,False,False,Silver,35-44,QLD,False,0.0
+CMP-00001,PROMO-00014,CUS-001737,treatment,Email,2025-10-02,True,False,Silver,25-34,NSW,True,9.65
+CMP-00001,PROMO-00014,CUS-003812,control,,,,,Bronze,65+,WA,False,0.0
+CMP-00001,PROMO-00014,CUS-003331,control,,,,,Gold,25-34,TAS,False,0.0
+CMP-00001,PROMO-00014,CUS-005619,treatment,Email,2025-10-02,False,False,Bronze,35-44,TAS,True,28.52
+CMP-00001,PROMO-00014,CUS-000369,treatment,Email,2025-10-02,True,False,Gold,55-64,ACT,True,18.67
+CMP-00001,PROMO-00014,CUS-001593,control,,,,,Gold,25-34,ACT,False,0.0
+CMP-00001,PROMO-00014,CUS-005501,treatment,In-Store Signage,2025-10-02,False,False,Silver,55-64,ACT,False,0.0
+CMP-00001,PROMO-00014,CUS-004452,treatment,In-Store Signage,2025-10-02,False,False,Silver,65+,TAS,False,0.0
+CMP-00001,PROMO-00014,CUS-000375,treatment,Email,2025-10-02,False,False,Bronze,55-64,TAS,False,0.0
+CMP-00001,PROMO-00014,CUS-004411,treatment,Email,2025-10-02,False,False,Bronze,55-64,ACT,False,0.0
+CMP-00001,PROMO-00014,CUS-000438,control,,,,,Silver,25-34,QLD,False,0.0
+CMP-00001,PROMO-00014,CUS-005685,treatment,In-Store Signage,2025-10-02,True,False,Bronze,55-64,WA,False,0.0
+CMP-00001,PROMO-00014,CUS-002608,treatment,Email,2025-10-02,True,False,Bronze,25-34,VIC,False,0.0
+CMP-00001,PROMO-00014,CUS-005797,control,,,,,Silver,35-44,SA,False,0.0
+CMP-00001,PROMO-00014,CUS-005369,treatment,App Push,2025-10-02,False,False,Bronze,25-34,SA,False,0.0
+CMP-00001,PROMO-00014,CUS-004171,treatment,Email,2025-10-02,False,False,Bronze,18-24,SA,False,0.0
+CMP-00001,PROMO-00014,CUS-004666,control,,,,,Bronze,45-54,NSW,False,0.0
+CMP-00001,PROMO-00014,CUS-003572,treatment,App Push,2025-10-02,True,False,Silver,65+,TAS,False,0.0
+CMP-00001,PROMO-00014,CUS-002821,treatment,Email,2025-10-02,True,False,Bronze,45-54,NSW,False,0.0
+CMP-00001,PROMO-00014,CUS-003472,treatment,Email,2025-10-02,True,False,Silver,25-34,TAS,False,0.0
+CMP-00001,PROMO-00014,CUS-004736,treatment,Email,2025-10-02,True,False,Bronze,55-64,WA,True,34.37
+CMP-00001,PROMO-00014,CUS-003462,treatment,In-Store Signage,2025-10-02,True,False,Silver,45-54,NSW,True,30.59
+CMP-00001,PROMO-00014,CUS-002462,treatment,Email,2025-10-02,True,False,Bronze,45-54,NSW,False,0.0
+CMP-00001,PROMO-00014,CUS-001552,control,,,,,Silver,18-24,NSW,False,0.0
+CMP-00001,PROMO-00014,CUS-005291,treatment,Email,2025-10-02,True,False,Silver,35-44,VIC,False,0.0
+CMP-00001,PROMO-00014,CUS-001282,control,,,,,Silver,18-24,NSW,False,0.0
+CMP-00001,PROMO-00014,CUS-001874,treatment,In-Store Signage,2025-10-02,True,True,Silver,35-44,WA,False,0.0
+CMP-00001,PROMO-00014,CUS-001741,control,,,,,Silver,45-54,WA,True,26.41
+CMP-00001,PROMO-00014,CUS-001718,control,,,,,Bronze,55-64,VIC,False,0.0
+CMP-00001,PROMO-00014,CUS-001995,treatment,Email,2025-10-02,False,False,Bronze,,SA,False,0.0
+CMP-00001,PROMO-00014,CUS-001171,control,,,,,Bronze,35-44,ACT,False,0.0
+CMP-00001,PROMO-00014,CUS-003956,treatment,In-Store Signage,2025-10-02,True,True,Bronze,18-24,VIC,False,0.0
+CMP-00001,PROMO-00014,CUS-005443,treatment,Email,2025-10-02,False,False,Bronze,,QLD,False,0.0
+CMP-00001,PROMO-00014,CUS-001947,control,,,,,Silver,65+,ACT,False,0.0
+CMP-00001,PROMO-00014,CUS-005978,control,,,,,Bronze,25-34,WA,False,0.0
+CMP-00001,PROMO-00014,CUS-004322,treatment,App Push,2025-10-02,False,False,Silver,25-34,TAS,False,0.0
+CMP-00001,PROMO-00014,CUS-005595,treatment,Email,2025-10-02,False,False,Bronze,25-34,VIC,False,0.0
+CMP-00001,PROMO-00014,CUS-002495,treatment,App Push,2025-10-02,False,False,Silver,45-54,WA,False,0.0
+CMP-00001,PROMO-00014,CUS-000039,treatment,Email,2025-10-02,True,False,Bronze,18-24,VIC,True,38.53
+CMP-00001,PROMO-00014,CUS-002362,treatment,In-Store Signage,2025-10-02,False,False,Silver,35-44,TAS,True,4.64
+CMP-00001,PROMO-00014,CUS-004423,treatment,In-Store Signage,2025-10-02,False,False,Silver,35-44,NSW,False,0.0
+CMP-00001,PROMO-00014,CUS-001964,treatment,In-Store Signage,2025-10-02,True,True,Gold,35-44,WA,False,0.0
+CMP-00001,PROMO-00014,CUS-001732,treatment,Email,2025-10-02,True,False,Bronze,65+,TAS,False,0.0
+CMP-00001,PROMO-00014,CUS-000618,treatment,Email,2025-10-02,True,True,Bronze,25-34,SA,False,0.0
+CMP-00001,PROMO-00014,CUS-003856,treatment,Email,2025-10-02,False,False,Silver,45-54,TAS,False,0.0
+CMP-00001,PROMO-00014,CUS-005233,treatment,Email,2025-10-02,False,False,Gold,45-54,ACT,True,17.76
+CMP-00001,PROMO-00014,CUS-001121,control,,,,,Bronze,65+,VIC,False,0.0
+CMP-00001,PROMO-00014,CUS-002935,treatment,Email,2025-10-02,True,False,Bronze,55-64,VIC,False,0.0
+CMP-00001,PROMO-00014,CUS-002298,treatment,Email,2025-10-02,True,False,Gold,25-34,VIC,True,32.35
+CMP-00001,PROMO-00014,CUS-003909,treatment,App Push,2025-10-02,True,False,Silver,18-24,QLD,False,0.0
+CMP-00001,PROMO-00014,CUS-003079,control,,,,,Bronze,25-34,VIC,False,0.0
+CMP-00001,PROMO-00014,CUS-003278,control,,,,,Silver,25-34,SA,True,17.53
+CMP-00001,PROMO-00014,CUS-005036,treatment,Email,2025-10-02,True,True,Bronze,65+,NSW,False,0.0
+CMP-00001,PROMO-00014,CUS-001381,control,,,,,Bronze,25-34,WA,False,0.0
+CMP-00001,PROMO-00014,CUS-001207,treatment,App Push,2025-10-02,False,False,Silver,45-54,NSW,False,0.0
+CMP-00001,PROMO-00014,CUS-004982,control,,,,,Silver,55-64,VIC,False,0.0
+CMP-00001,PROMO-00014,CUS-003831,control,,,,,Bronze,65+,SA,False,0.0
+CMP-00001,PROMO-00014,CUS-002860,treatment,Email,2025-10-02,True,False,Bronze,35-44,VIC,True,22.73
+CMP-00001,PROMO-00014,CUS-004413,treatment,In-Store Signage,2025-10-02,True,False,Gold,45-54,SA,False,0.0
+CMP-00001,PROMO-00014,CUS-003583,treatment,App Push,2025-10-02,True,False,Gold,25-34,ACT,False,0.0
+CMP-00001,PROMO-00014,CUS-004203,treatment,Email,2025-10-02,True,False,Bronze,25-34,SA,False,0.0
+CMP-00001,PROMO-00014,CUS-001404,control,,,,,Bronze,35-44,VIC,False,0.0
+CMP-00001,PROMO-00014,CUS-000475,control,,,,,Silver,45-54,TAS,False,0.0
+CMP-00001,PROMO-00014,CUS-004806,treatment,Email,2025-10-02,True,True,Bronze,25-34,NSW,False,0.0
+CMP-00001,PROMO-00014,CUS-004172,treatment,Email,2025-10-02,True,False,Bronze,65+,QLD,False,0.0
+CMP-00001,PROMO-00014,CUS-000488,treatment,Email,2025-10-02,False,False,Silver,55-64,WA,False,0.0
+CMP-00001,PROMO-00014,CUS-001878,control,,,,,Gold,55-64,ACT,False,0.0
+CMP-00001,PROMO-00014,CUS-001106,control,,,,,Bronze,45-54,NSW,False,0.0
+CMP-00001,PROMO-00014,CUS-003535,treatment,Email,2025-10-02,True,True,Silver,18-24,QLD,False,0.0
+CMP-00001,PROMO-00014,CUS-004048,control,,,,,Bronze,25-34,WA,True,23.51
+CMP-00001,PROMO-00014,CUS-004506,treatment,In-Store Signage,2025-10-02,False,False,Bronze,18-24,WA,True,25.72
+CMP-00001,PROMO-00014,CUS-003095,control,,,,,Silver,35-44,NSW,False,0.0
+CMP-00001,PROMO-00014,CUS-004355,control,,,,,Gold,65+,QLD,False,0.0
+CMP-00001,PROMO-00014,CUS-005955,control,,,,,Bronze,18-24,NSW,False,0.0
+CMP-00001,PROMO-00014,CUS-003978,treatment,App Push,2025-10-02,True,False,Bronze,35-44,QLD,False,0.0
+CMP-00001,PROMO-00014,CUS-001667,control,,,,,Bronze,55-64,WA,True,20.56
+CMP-00001,PROMO-00014,CUS-004464,treatment,Email,2025-10-02,True,True,Silver,35-44,NSW,False,0.0
+CMP-00001,PROMO-00014,CUS-000747,control,,,,,Bronze,18-24,QLD,False,0.0
+CMP-00001,PROMO-00014,CUS-000056,treatment,Email,2025-10-02,False,False,Bronze,65+,TAS,False,0.0
+CMP-00001,PROMO-00014,CUS-000205,control,,,,,Bronze,45-54,NSW,False,0.0
+CMP-00001,PROMO-00014,CUS-005688,treatment,In-Store Signage,2025-10-02,False,False,Bronze,65+,TAS,False,0.0
+CMP-00001,PROMO-00014,CUS-001745,treatment,Email,2025-10-02,True,True,Bronze,65+,NSW,True,20.31
+CMP-00001,PROMO-00014,CUS-000215,treatment,App Push,2025-10-02,True,True,Silver,55-64,TAS,True,36.77
+CMP-00001,PROMO-00014,CUS-001769,control,,,,,Bronze,35-44,ACT,False,0.0
+CMP-00001,PROMO-00014,CUS-004341,control,,,,,Gold,45-54,WA,False,0.0
+CMP-00001,PROMO-00014,CUS-001912,control,,,,,Bronze,65+,ACT,True,6.42
+CMP-00001,PROMO-00014,CUS-004793,control,,,,,Bronze,25-34,QLD,False,0.0
+CMP-00001,PROMO-00014,CUS-002078,treatment,In-Store Signage,2025-10-02,False,False,Bronze,18-24,QLD,True,36.82
+CMP-00001,PROMO-00014,CUS-005490,control,,,,,Silver,55-64,VIC,False,0.0
+CMP-00001,PROMO-00014,CUS-004302,treatment,App Push,2025-10-02,True,False,Silver,,TAS,True,8.65
+CMP-00001,PROMO-00014,CUS-003435,treatment,Email,2025-10-02,True,False,Bronze,35-44,TAS,True,5.11
+CMP-00001,PROMO-00014,CUS-002963,treatment,Email,2025-10-02,False,False,Gold,18-24,WA,False,0.0
+CMP-00001,PROMO-00014,CUS-000826,control,,,,,Silver,45-54,VIC,False,0.0
+CMP-00001,PROMO-00014,CUS-002276,control,,,,,Bronze,45-54,SA,False,0.0
+CMP-00001,PROMO-00014,CUS-003881,control,,,,,Bronze,55-64,NSW,False,0.0
+CMP-00001,PROMO-00014,CUS-004638,treatment,Email,2025-10-02,True,True,Bronze,25-34,ACT,False,0.0
+CMP-00001,PROMO-00014,CUS-003837,control,,,,,Bronze,18-24,NSW,True,22.0
+CMP-00001,PROMO-00014,CUS-005863,treatment,App Push,2025-10-02,True,False,Gold,55-64,ACT,False,0.0
+CMP-00001,PROMO-00014,CUS-000061,control,,,,,Silver,55-64,QLD,False,0.0
+CMP-00001,PROMO-00014,CUS-005265,treatment,Email,2025-10-02,True,False,Silver,25-34,NSW,True,27.54
+CMP-00001,PROMO-00014,CUS-004899,control,,,,,Bronze,18-24,TAS,False,0.0
+CMP-00001,PROMO-00014,CUS-000568,control,,,,,Bronze,55-64,TAS,True,13.57
+CMP-00001,PROMO-00014,CUS-001907,control,,,,,Bronze,55-64,QLD,False,0.0
+CMP-00001,PROMO-00014,CUS-000406,treatment,App Push,2025-10-02,True,False,Bronze,35-44,SA,False,0.0
+CMP-00001,PROMO-00014,CUS-004175,treatment,Email,2025-10-02,False,False,Silver,65+,ACT,False,0.0
+CMP-00001,PROMO-00014,CUS-003578,treatment,Email,2025-10-02,True,False,Silver,55-64,NSW,False,0.0
+CMP-00001,PROMO-00014,CUS-001240,control,,,,,Silver,25-34,TAS,False,0.0
+CMP-00001,PROMO-00014,CUS-003013,treatment,Email,2025-10-02,False,False,Bronze,45-54,NSW,False,0.0
+CMP-00001,PROMO-00014,CUS-003375,control,,,,,Gold,55-64,ACT,False,0.0
+CMP-00001,PROMO-00014,CUS-000143,treatment,Email,2025-10-02,True,False,Bronze,,ACT,True,19.25
+CMP-00001,PROMO-00014,CUS-003085,control,,,,,Bronze,55-64,VIC,False,0.0
+CMP-00001,PROMO-00014,CUS-000239,treatment,Email,2025-10-02,False,False,Silver,45-54,QLD,False,0.0
+CMP-00001,PROMO-00014,CUS-001047,control,,,,,Silver,18-24,SA,False,0.0
+CMP-00001,PROMO-00014,CUS-001462,control,,,,,Silver,25-34,SA,False,0.0
+CMP-00001,PROMO-00014,CUS-005064,control,,,,,Gold,45-54,TAS,False,0.0
+CMP-00001,PROMO-00014,CUS-001574,treatment,Email,2025-10-02,False,False,Bronze,25-34,VIC,False,0.0
+CMP-00001,PROMO-00014,CUS-005651,control,,,,,Bronze,55-64,QLD,True,15.15
+CMP-00001,PROMO-00014,CUS-003195,control,,,,,Bronze,65+,QLD,False,0.0
+CMP-00001,PROMO-00014,CUS-000642,control,,,,,Silver,65+,SA,False,0.0
+CMP-00001,PROMO-00014,CUS-002150,treatment,In-Store Signage,2025-10-02,True,False,Bronze,25-34,VIC,False,0.0
+CMP-00001,PROMO-00014,CUS-002537,treatment,App Push,2025-10-02,False,False,Bronze,65+,NSW,False,0.0
+CMP-00001,PROMO-00014,CUS-003458,control,,,,,Bronze,45-54,TAS,False,0.0
+CMP-00001,PROMO-00014,CUS-002819,control,,,,,Bronze,18-24,WA,False,0.0
+CMP-00001,PROMO-00014,CUS-005351,control,,,,,Silver,35-44,TAS,False,0.0
+CMP-00001,PROMO-00014,CUS-005478,treatment,App Push,2025-10-02,True,False,Silver,25-34,SA,True,16.82
+CMP-00001,PROMO-00014,CUS-002698,treatment,App Push,2025-10-02,False,False,Silver,25-34,WA,False,0.0
+CMP-00001,PROMO-00014,CUS-001740,treatment,App Push,2025-10-02,True,False,Silver,25-34,ACT,True,35.02
+CMP-00001,PROMO-00014,CUS-003457,control,,,,,Bronze,35-44,NSW,True,8.27
+CMP-00001,PROMO-00014,CUS-002940,control,,,,,Bronze,18-24,QLD,False,0.0
+CMP-00001,PROMO-00014,CUS-000828,control,,,,,Bronze,18-24,SA,False,0.0
+CMP-00001,PROMO-00014,CUS-000856,control,,,,,Silver,35-44,ACT,True,16.79
+CMP-00001,PROMO-00014,CUS-001122,treatment,Email,2025-10-02,False,False,Bronze,65+,VIC,False,0.0
+CMP-00001,PROMO-00014,CUS-002286,control,,,,,Gold,35-44,VIC,False,0.0
+CMP-00001,PROMO-00014,CUS-003292,control,,,,,Bronze,35-44,SA,False,0.0
+CMP-00001,PROMO-00014,CUS-002181,treatment,Email,2025-10-02,True,False,Silver,35-44,TAS,True,10.78
+CMP-00001,PROMO-00014,CUS-000241,control,,,,,Bronze,18-24,VIC,False,0.0
+CMP-00001,PROMO-00014,CUS-003025,control,,,,,Bronze,35-44,ACT,False,0.0
+CMP-00001,PROMO-00014,CUS-002211,control,,,,,Silver,55-64,VIC,False,0.0
+CMP-00001,PROMO-00014,CUS-004735,control,,,,,Bronze,35-44,WA,False,0.0
+CMP-00001,PROMO-00014,CUS-003254,treatment,Email,2025-10-02,True,True,Bronze,18-24,WA,False,0.0
+CMP-00001,PROMO-00014,CUS-000272,control,,,,,Silver,35-44,VIC,False,0.0
+CMP-00001,PROMO-00014,CUS-001558,control,,,,,Bronze,55-64,WA,False,0.0
+CMP-00001,PROMO-00014,CUS-002586,treatment,App Push,2025-10-02,False,False,Bronze,45-54,VIC,True,11.78
+CMP-00001,PROMO-00014,CUS-001606,control,,,,,Gold,65+,NSW,False,0.0
+CMP-00001,PROMO-00014,CUS-000197,treatment,App Push,2025-10-02,True,False,Bronze,65+,TAS,False,0.0
+CMP-00001,PROMO-00014,CUS-001500,treatment,App Push,2025-10-02,True,False,Bronze,25-34,QLD,True,30.17
+CMP-00001,PROMO-00014,CUS-005378,control,,,,,Gold,65+,VIC,False,0.0
+CMP-00001,PROMO-00014,CUS-000987,treatment,Email,2025-10-02,True,False,Bronze,65+,WA,False,0.0
+CMP-00001,PROMO-00014,CUS-000357,treatment,In-Store Signage,2025-10-02,True,True,Bronze,45-54,QLD,False,0.0
+CMP-00001,PROMO-00014,CUS-004635,control,,,,,Bronze,65+,TAS,False,0.0
+CMP-00001,PROMO-00014,CUS-004574,treatment,Email,2025-10-02,False,False,Bronze,55-64,WA,False,0.0
+CMP-00001,PROMO-00014,CUS-002196,control,,,,,Bronze,,NSW,False,0.0
+CMP-00001,PROMO-00014,CUS-005614,control,,,,,Silver,,WA,True,15.82
+CMP-00001,PROMO-00014,CUS-000016,control,,,,,Gold,,VIC,False,0.0
+CMP-00001,PROMO-00014,CUS-003797,treatment,Email,2025-10-02,False,False,Bronze,25-34,ACT,True,35.23
+CMP-00001,PROMO-00014,CUS-005303,treatment,Email,2025-10-02,False,False,Silver,18-24,QLD,False,0.0
+CMP-00001,PROMO-00014,CUS-000501,treatment,Email,2025-10-02,True,False,Silver,45-54,VIC,True,33.63
+CMP-00001,PROMO-00014,CUS-001407,treatment,App Push,2025-10-02,True,False,Bronze,35-44,SA,True,14.97
+CMP-00001,PROMO-00014,CUS-003740,control,,,,,Silver,65+,NSW,False,0.0
+CMP-00001,PROMO-00014,CUS-000082,treatment,Email,2025-10-02,False,False,Bronze,35-44,ACT,False,0.0
+CMP-00001,PROMO-00014,CUS-004969,control,,,,,Bronze,45-54,NSW,False,0.0
+CMP-00001,PROMO-00014,CUS-003183,treatment,Email,2025-10-02,True,False,Silver,18-24,NSW,False,0.0
+CMP-00001,PROMO-00014,CUS-001637,treatment,Email,2025-10-02,False,False,Bronze,35-44,SA,True,17.84
+CMP-00001,PROMO-00014,CUS-003742,treatment,Email,2025-10-02,False,False,Bronze,65+,VIC,False,0.0
+CMP-00001,PROMO-00014,CUS-003949,treatment,Email,2025-10-02,False,False,Bronze,,ACT,False,0.0
+CMP-00001,PROMO-00014,CUS-002638,treatment,Email,2025-10-02,True,True,Bronze,55-64,QLD,True,34.83
+CMP-00001,PROMO-00014,CUS-000805,treatment,App Push,2025-10-02,True,False,Bronze,55-64,ACT,False,0.0
+CMP-00001,PROMO-00014,CUS-001423,treatment,Email,2025-10-02,True,False,Silver,18-24,QLD,True,15.8
+CMP-00001,PROMO-00014,CUS-002177,treatment,Email,2025-10-02,False,False,Bronze,25-34,TAS,False,0.0
+CMP-00001,PROMO-00014,CUS-001075,control,,,,,Silver,55-64,ACT,False,0.0
+CMP-00001,PROMO-00014,CUS-001876,treatment,Email,2025-10-02,False,False,Silver,55-64,ACT,True,16.02
+CMP-00001,PROMO-00014,CUS-005408,control,,,,,Bronze,65+,WA,False,0.0
+CMP-00001,PROMO-00014,CUS-000079,treatment,In-Store Signage,2025-10-02,False,False,Bronze,65+,VIC,False,0.0
+CMP-00001,PROMO-00014,CUS-002239,treatment,In-Store Signage,2025-10-02,False,False,Bronze,25-34,SA,False,0.0
+CMP-00001,PROMO-00014,CUS-002112,control,,,,,Silver,25-34,TAS,False,0.0
+CMP-00001,PROMO-00014,CUS-003443,control,,,,,Bronze,45-54,QLD,False,0.0
+CMP-00001,PROMO-00014,CUS-004723,control,,,,,Bronze,65+,SA,False,0.0
+CMP-00001,PROMO-00014,CUS-002762,control,,,,,Bronze,55-64,SA,False,0.0
+CMP-00001,PROMO-00014,CUS-004970,control,,,,,Silver,55-64,NSW,False,0.0
+CMP-00001,PROMO-00014,CUS-002633,treatment,Email,2025-10-02,False,False,Silver,65+,ACT,False,0.0
+CMP-00001,PROMO-00014,CUS-000691,control,,,,,Silver,25-34,TAS,False,0.0
+CMP-00001,PROMO-00014,CUS-002491,treatment,Email,2025-10-02,False,False,Silver,55-64,TAS,True,40.61
+CMP-00001,PROMO-00014,CUS-000321,treatment,Email,2025-10-02,True,False,Silver,65+,TAS,False,0.0
+CMP-00001,PROMO-00014,CUS-004744,treatment,Email,2025-10-02,True,True,Bronze,55-64,QLD,False,0.0
+CMP-00001,PROMO-00014,CUS-000586,control,,,,,Silver,45-54,QLD,False,0.0
+CMP-00001,PROMO-00014,CUS-000275,treatment,In-Store Signage,2025-10-02,False,False,Gold,45-54,QLD,True,25.89
+CMP-00001,PROMO-00014,CUS-004487,treatment,Email,2025-10-02,True,True,Silver,35-44,VIC,False,0.0
+CMP-00001,PROMO-00014,CUS-000780,control,,,,,Bronze,18-24,QLD,False,0.0
+CMP-00001,PROMO-00014,CUS-004227,treatment,Email,2025-10-02,True,True,Bronze,55-64,ACT,False,0.0
+CMP-00001,PROMO-00014,CUS-001410,treatment,Email,2025-10-02,True,False,Bronze,45-54,WA,False,0.0
+CMP-00001,PROMO-00014,CUS-004937,treatment,Email,2025-10-02,True,True,Bronze,18-24,VIC,True,30.79
+CMP-00001,PROMO-00014,CUS-003007,control,,,,,Silver,55-64,SA,False,0.0
+CMP-00001,PROMO-00014,CUS-002950,treatment,App Push,2025-10-02,False,False,Gold,55-64,ACT,False,0.0
+CMP-00001,PROMO-00014,CUS-000001,treatment,Email,2025-10-02,True,False,Silver,,WA,False,0.0
+CMP-00001,PROMO-00014,CUS-001841,control,,,,,Bronze,45-54,WA,False,0.0
+CMP-00001,PROMO-00014,CUS-002077,treatment,In-Store Signage,2025-10-02,True,False,Bronze,18-24,NSW,True,33.95
+CMP-00001,PROMO-00014,CUS-005870,treatment,Email,2025-10-02,False,False,Silver,65+,NSW,False,0.0
+CMP-00001,PROMO-00014,CUS-005959,treatment,App Push,2025-10-02,True,False,Gold,35-44,VIC,False,0.0
+CMP-00001,PROMO-00014,CUS-002748,treatment,Email,2025-10-02,True,True,Gold,18-24,ACT,False,0.0
+CMP-00001,PROMO-00014,CUS-005735,treatment,Email,2025-10-02,True,False,Bronze,65+,ACT,False,0.0
+CMP-00001,PROMO-00014,CUS-000848,control,,,,,Silver,45-54,QLD,False,0.0
+CMP-00001,PROMO-00014,CUS-004025,control,,,,,Silver,35-44,ACT,False,0.0
+CMP-00001,PROMO-00014,CUS-003042,treatment,Email,2025-10-02,True,True,Gold,65+,VIC,False,0.0
+CMP-00001,PROMO-00014,CUS-000556,treatment,Email,2025-10-02,False,False,Silver,35-44,NSW,False,0.0
+CMP-00001,PROMO-00014,CUS-003298,treatment,In-Store Signage,2025-10-02,False,False,Silver,65+,ACT,True,7.74
+CMP-00001,PROMO-00014,CUS-002280,treatment,In-Store Signage,2025-10-02,False,False,Bronze,35-44,VIC,False,0.0
+CMP-00001,PROMO-00014,CUS-003312,treatment,Email,2025-10-02,True,False,Bronze,65+,ACT,False,0.0
+CMP-00001,PROMO-00014,CUS-003378,treatment,Email,2025-10-02,True,False,Bronze,18-24,VIC,True,21.33
+CMP-00001,PROMO-00014,CUS-000144,treatment,App Push,2025-10-02,True,False,Silver,45-54,TAS,False,0.0
+CMP-00001,PROMO-00014,CUS-004180,treatment,App Push,2025-10-02,False,False,Bronze,25-34,NSW,False,0.0
+CMP-00001,PROMO-00014,CUS-002230,treatment,In-Store Signage,2025-10-02,True,False,Bronze,65+,WA,False,0.0
+CMP-00001,PROMO-00014,CUS-001449,control,,,,,Bronze,25-34,NSW,False,0.0
+CMP-00001,PROMO-00014,CUS-004588,treatment,In-Store Signage,2025-10-02,False,False,Gold,45-54,SA,False,0.0
+CMP-00001,PROMO-00014,CUS-004548,treatment,Email,2025-10-02,False,False,Bronze,35-44,ACT,False,0.0
+CMP-00001,PROMO-00014,CUS-004359,control,,,,,Bronze,65+,VIC,False,0.0
+CMP-00001,PROMO-00014,CUS-002739,treatment,App Push,2025-10-02,True,True,Silver,65+,SA,False,0.0
+CMP-00001,PROMO-00014,CUS-001189,treatment,App Push,2025-10-02,True,False,Bronze,65+,ACT,False,0.0
+CMP-00001,PROMO-00014,CUS-002317,control,,,,,Silver,65+,VIC,True,36.03
+CMP-00001,PROMO-00014,CUS-000808,control,,,,,Gold,55-64,WA,False,0.0
+CMP-00001,PROMO-00014,CUS-005743,treatment,In-Store Signage,2025-10-02,True,False,Bronze,35-44,SA,False,0.0
+CMP-00001,PROMO-00014,CUS-004098,control,,,,,Silver,55-64,WA,False,0.0
+CMP-00001,PROMO-00014,CUS-002886,control,,,,,Bronze,65+,QLD,True,13.76
+CMP-00001,PROMO-00014,CUS-002179,control,,,,,Silver,25-34,SA,False,0.0
+CMP-00001,PROMO-00014,CUS-000135,control,,,,,Gold,25-34,VIC,False,0.0
+CMP-00001,PROMO-00014,CUS-004159,control,,,,,Bronze,45-54,WA,False,0.0
+CMP-00001,PROMO-00014,CUS-005923,treatment,Email,2025-10-02,False,False,Bronze,18-24,NSW,False,0.0
+CMP-00001,PROMO-00014,CUS-000153,treatment,App Push,2025-10-02,False,False,Bronze,25-34,NSW,False,0.0
+CMP-00001,PROMO-00014,CUS-000207,control,,,,,Bronze,55-64,VIC,False,0.0
+CMP-00001,PROMO-00014,CUS-000977,treatment,App Push,2025-10-02,True,True,Gold,25-34,QLD,True,18.59
+CMP-00001,PROMO-00014,CUS-000782,treatment,In-Store Signage,2025-10-02,False,False,Silver,55-64,ACT,False,0.0
+CMP-00001,PROMO-00014,CUS-004636,control,,,,,Silver,45-54,QLD,True,9.58
+CMP-00001,PROMO-00014,CUS-000900,control,,,,,Bronze,45-54,WA,False,0.0
+CMP-00001,PROMO-00014,CUS-002804,control,,,,,Bronze,55-64,ACT,True,35.37
+CMP-00001,PROMO-00014,CUS-005232,control,,,,,Bronze,45-54,TAS,True,29.86
+CMP-00001,PROMO-00014,CUS-001008,control,,,,,Gold,65+,ACT,False,0.0
+CMP-00001,PROMO-00014,CUS-001968,control,,,,,Bronze,18-24,SA,False,0.0
+CMP-00001,PROMO-00014,CUS-004338,treatment,Email,2025-10-02,False,False,Silver,25-34,WA,True,24.87
+CMP-00001,PROMO-00014,CUS-004369,control,,,,,Bronze,35-44,SA,False,0.0
+CMP-00001,PROMO-00014,CUS-004426,treatment,Email,2025-10-02,True,True,Silver,,SA,False,0.0
+CMP-00001,PROMO-00014,CUS-003136,treatment,Email,2025-10-02,False,False,Bronze,25-34,QLD,False,0.0
+CMP-00001,PROMO-00014,CUS-001455,treatment,App Push,2025-10-02,True,False,Bronze,25-34,NSW,False,0.0
+CMP-00001,PROMO-00014,CUS-005179,treatment,App Push,2025-10-02,True,True,Bronze,45-54,VIC,False,0.0
+CMP-00001,PROMO-00014,CUS-002534,treatment,Email,2025-10-02,False,False,Silver,45-54,WA,True,23.23
+CMP-00001,PROMO-00014,CUS-002786,treatment,App Push,2025-10-02,True,False,Silver,45-54,NSW,False,0.0
+CMP-00001,PROMO-00014,CUS-000822,treatment,Email,2025-10-02,True,False,Bronze,18-24,ACT,False,0.0
+CMP-00001,PROMO-00014,CUS-004246,control,,,,,Silver,35-44,WA,False,0.0
+CMP-00001,PROMO-00014,CUS-004713,control,,,,,Silver,25-34,WA,False,0.0
+CMP-00001,PROMO-00014,CUS-004901,treatment,Email,2025-10-02,False,False,Silver,25-34,NSW,False,0.0
+CMP-00001,PROMO-00014,CUS-003506,treatment,Email,2025-10-02,True,False,Silver,18-24,ACT,False,0.0
+CMP-00001,PROMO-00014,CUS-000289,control,,,,,Bronze,55-64,TAS,False,0.0
+CMP-00001,PROMO-00014,CUS-005734,treatment,Email,2025-10-02,False,False,Bronze,65+,QLD,True,27.9
+CMP-00001,PROMO-00014,CUS-002128,control,,,,,Bronze,35-44,SA,False,0.0
+CMP-00001,PROMO-00014,CUS-003051,treatment,Email,2025-10-02,False,False,Bronze,18-24,SA,True,6.42
+CMP-00001,PROMO-00014,CUS-004629,treatment,App Push,2025-10-02,False,False,Bronze,25-34,TAS,False,0.0
+CMP-00001,PROMO-00014,CUS-002992,treatment,In-Store Signage,2025-10-02,False,False,Bronze,55-64,NSW,False,0.0
+CMP-00001,PROMO-00014,CUS-000862,treatment,Email,2025-10-02,True,False,Silver,45-54,TAS,True,33.85
+CMP-00001,PROMO-00014,CUS-004916,control,,,,,Silver,45-54,SA,False,0.0
+CMP-00001,PROMO-00014,CUS-004790,treatment,Email,2025-10-02,False,False,Bronze,35-44,SA,False,0.0
+CMP-00001,PROMO-00014,CUS-003705,control,,,,,Bronze,35-44,SA,True,28.84
+CMP-00001,PROMO-00014,CUS-004304,control,,,,,Silver,45-54,QLD,True,38.42
+CMP-00001,PROMO-00014,CUS-000443,treatment,App Push,2025-10-02,False,False,Silver,25-34,WA,True,37.8
+CMP-00001,PROMO-00014,CUS-003376,control,,,,,Bronze,18-24,SA,False,0.0
+CMP-00001,PROMO-00014,CUS-000470,control,,,,,Bronze,45-54,NSW,True,39.82
+CMP-00001,PROMO-00014,CUS-005647,treatment,Email,2025-10-02,True,False,Silver,35-44,QLD,False,0.0
+CMP-00001,PROMO-00014,CUS-000118,control,,,,,Silver,25-34,SA,False,0.0
+CMP-00001,PROMO-00014,CUS-002921,treatment,App Push,2025-10-02,False,False,Silver,,ACT,False,0.0
+CMP-00001,PROMO-00014,CUS-000226,treatment,Email,2025-10-02,False,False,Silver,65+,SA,True,19.36
+CMP-00001,PROMO-00014,CUS-005286,control,,,,,Bronze,25-34,SA,False,0.0
+CMP-00001,PROMO-00014,CUS-000810,control,,,,,Silver,45-54,SA,False,0.0
+CMP-00001,PROMO-00014,CUS-004656,control,,,,,Gold,35-44,QLD,False,0.0
+CMP-00001,PROMO-00014,CUS-004596,treatment,Email,2025-10-02,False,False,Bronze,55-64,NSW,False,0.0
+CMP-00001,PROMO-00014,CUS-002551,control,,,,,Bronze,25-34,NSW,False,0.0
+CMP-00001,PROMO-00014,CUS-003547,treatment,Email,2025-10-02,True,False,Gold,35-44,ACT,False,0.0

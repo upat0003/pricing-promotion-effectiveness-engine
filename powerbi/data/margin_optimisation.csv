@@ -1,0 +1,11 @@
+category_id,category_name,estimated_elasticity,margin_maximising_discount_depth_pct,revenue_maximising_discount_depth_pct,expected_margin_index_at_recommendation,expected_margin_pct_at_recommendation,current_target_margin_pct,zero_discount_margin_index,margin_uplift_vs_no_discount_pct
+CAT-06,Health & Beauty,-0.69,0.0,0.0,4618.2,0.3283,0.42,4618.2,0.0
+CAT-08,Pet Care,-0.887,0.0,0.0,5756.4,0.3384,0.32,5756.4,0.0
+CAT-01,Beverages,-1.634,0.0,0.19,1731.8,0.3382,0.24,1731.8,0.0
+CAT-02,Snacks & Confectionery,-1.433,0.0,0.17,1407.3,0.3236,0.28,1407.3,0.0
+CAT-07,Household & Cleaning,-0.789,0.0,0.0,2997.7,0.3092,0.34,2997.7,0.0
+CAT-09,Baby Care,-0.554,0.0,0.0,7136.4,0.3345,0.3,7136.4,0.0
+CAT-04,Bakery,-0.895,0.0,0.0,1571.4,0.3326,0.3,1571.4,0.0
+CAT-03,Dairy & Chilled,-1.054,0.0,0.21,2234.5,0.3602,0.22,2234.5,0.0
+CAT-10,General Merchandise,-1.125,0.0,0.2,8064.1,0.349,0.36,8064.1,0.0
+CAT-05,Frozen Foods,-1.111,0.0,0.2,3015.5,0.3459,0.26,3015.5,0.0

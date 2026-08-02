@@ -1,0 +1,4 @@
+feature,psi,severity,reference_window_weeks,current_window_weeks
+avg_selling_price,0.0199,stable,39,40
+discount_incidence,,stable,39,40
+units_per_transaction,0.0,stable,39,40

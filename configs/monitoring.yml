@@ -1,0 +1,35 @@
+# Thresholds consumed by python/monitoring/guardrail_monitor.py
+# Kept separate from config.yml so operations/governance can change alert
+# thresholds without touching modelling configuration.
+
+model_health:
+  elasticity_model:
+    max_age_days_warning: 60
+    max_age_days_critical: 120
+    min_r_squared: 0.35
+  uplift_model:
+    max_age_days_warning: 45
+    max_age_days_critical: 90
+    min_qini_score: 0.02
+  recommendation_engine:
+    max_age_days_warning: 30
+    max_age_days_critical: 60
+
+drift:
+  psi_features:
+    - avg_selling_price
+    - discount_depth_pct
+    - units_per_transaction
+    - competitor_price_gap_pct
+  psi_warning: 0.10
+  psi_critical: 0.25
+
+guardrail_breaches:
+  margin_floor_pct: 0.15
+  discount_ceiling_pct: 0.50
+  promotion_roi_floor: 1.0
+  fairness_price_dispersion_pct: 0.06
+
+alerting:
+  channels: [governance_dashboard, decision_audit_log]
+  escalation_after_consecutive_breaches: 2

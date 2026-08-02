@@ -1,0 +1,78 @@
+# Pricing and Promotion Effectiveness Engine - core configuration
+# All modules read this file through python/utils/config.py so that a single
+# change here (e.g. switching dev_mode off) reshapes the whole run.
+
+environment: dev
+
+random_seed: 42
+
+# dev_mode keeps the synthetic estate small enough to run on a laptop in
+# under a minute. Flip to false (or override via PRICING_ENGINE_DEV_MODE=0)
+# to generate the production-scale volumes used for load testing.
+dev_mode: true
+
+volumes:
+  dev:
+    stores: 18
+    products: 220
+    customers: 6000
+    weeks_of_history: 78          # ~18 months
+    avg_transactions_per_store_week: 260
+  full:
+    stores: 140
+    products: 3200
+    customers: 450000
+    weeks_of_history: 156         # 3 years
+    avg_transactions_per_store_week: 4200
+
+paths:
+  raw: data/raw
+  reference: data/reference
+  processed: data/processed
+  samples: data/samples
+  powerbi_data: powerbi/data
+  artifacts: artifacts
+  warehouse_db: data/processed/pricing_engine.duckdb
+
+data_quality:
+  max_null_rate_critical_fields: 0.02
+  price_outlier_zscore: 4.0
+  duplicate_transaction_tolerance: 0.0015
+
+elasticity:
+  min_observations_per_segment: 40
+  winsorize_quantiles: [0.01, 0.99]
+  ridge_alpha: 1.0
+
+uplift:
+  test_size: 0.25
+  n_estimators: 300
+  max_depth: 4
+  min_samples_leaf: 25
+
+causal_impact:
+  pre_period_weeks: 8
+  post_period_weeks: 6
+  significance_level: 0.05
+
+margin_optimisation:
+  min_gross_margin_pct: 0.18
+  max_discount_depth_pct: 0.45
+  search_step_pct: 0.01
+
+guardrails:
+  max_discount_depth_pct: 0.50
+  min_margin_pct: 0.15
+  max_price_change_pct_per_review: 0.12
+  min_promotion_roi: 1.0
+  fairness_max_price_dispersion_pct: 0.06
+
+monitoring:
+  psi_warning_threshold: 0.10
+  psi_critical_threshold: 0.25
+  elasticity_drift_pct_warning: 0.15
+  model_staleness_days_warning: 60
+  model_staleness_days_critical: 120
+
+logging:
+  config_path: configs/logging.yml

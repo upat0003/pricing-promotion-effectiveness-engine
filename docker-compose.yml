@@ -1,0 +1,21 @@
+services:
+  pipeline:
+    build: .
+    container_name: pricing_promotion_pipeline
+    environment:
+      - PRICING_ENGINE_DEV_MODE=1
+    volumes:
+      - ./data:/app/data
+      - ./powerbi/data:/app/powerbi/data
+      - ./artifacts:/app/artifacts
+      - ./governance:/app/governance
+    command: ["python", "-m", "python.pipeline"]
+
+  render_dashboards:
+    build: .
+    container_name: pricing_promotion_dashboards
+    volumes:
+      - ./powerbi:/app/powerbi
+    command: ["python", "powerbi/Templates/render_mockups.py"]
+    depends_on:
+      - pipeline

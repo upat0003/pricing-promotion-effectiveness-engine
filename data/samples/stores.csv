@@ -1,0 +1,19 @@
+store_id,store_name,region,city,format,size_sqm,urban_rural,price_zone_multiplier,opened_date
+STR-001,Melbourne CBD Flagship,VIC,Melbourne,Flagship,3400,Urban,1.0,2017-01-03
+STR-002,Richmond Central,VIC,Melbourne,Standard,2100,Urban,1.0,2013-08-01
+STR-003,Box Hill Metro,VIC,Melbourne,Standard,1950,Urban,1.0,2011-03-05
+STR-004,Geelong Waterfront,VIC,Geelong,Standard,1800,Regional,1.0,2022-11-29
+STR-005,Ballarat West,VIC,Ballarat,Express,950,Regional,1.0,2021-01-08
+STR-006,Sydney Harbour Flagship,NSW,Sydney,Flagship,3600,Urban,1.02,2017-05-14
+STR-007,Parramatta Square,NSW,Sydney,Standard,2200,Urban,1.02,2018-07-23
+STR-008,Newcastle East,NSW,Newcastle,Standard,1750,Regional,1.02,2014-06-23
+STR-009,Wollongong Central,NSW,Wollongong,Express,900,Regional,1.02,2021-11-30
+STR-010,Brisbane City Flagship,QLD,Brisbane,Flagship,3100,Urban,0.98,2023-02-02
+STR-011,South Bank Metro,QLD,Brisbane,Standard,2000,Urban,0.98,2011-10-05
+STR-012,Gold Coast Central,QLD,Gold Coast,Standard,2050,Urban,0.98,2013-06-08
+STR-013,Cairns Tropics,QLD,Cairns,Express,880,Regional,0.98,2021-11-02
+STR-014,Adelaide CBD,SA,Adelaide,Standard,1900,Urban,0.97,2021-05-17
+STR-015,Perth Riverside,WA,Perth,Flagship,2950,Urban,1.03,2019-06-26
+STR-016,Fremantle Village,WA,Perth,Express,870,Urban,1.03,2017-10-05
+STR-017,Hobart Waterfront,TAS,Hobart,Standard,1600,Regional,0.96,2021-07-27
+STR-018,Canberra Civic,ACT,Canberra,Standard,1850,Urban,1.01,2015-06-20

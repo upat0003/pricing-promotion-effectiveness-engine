@@ -1,0 +1,33 @@
+[project]
+name = "pricing-promotion-effectiveness-engine"
+version = "1.0.0"
+description = "Pricing and promotion effectiveness engine: elasticity, uplift, causal-impact and margin-optimisation analytics on a Medallion architecture with governance and Power BI reporting."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+
+dependencies = [
+    "numpy>=2.0,<3",
+    "pandas>=2.2,<3.1",
+    "duckdb>=1.1,<2",
+    "scikit-learn>=1.4,<2",
+    "statsmodels>=0.14,<0.15",
+    "scipy>=1.11,<2",
+    "PyYAML>=6.0,<7",
+    "Pillow>=10.0,<12",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0,<9", "ruff>=0.5"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+
+[tool.ruff]
+line-length = 130
+target-version = "py311"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"

@@ -1,0 +1,179 @@
+product_id,recommended_action,priority,approver_role,decision,overridden,override_reason,guardrail_compliant_at_decision,decision_timestamp
+PRD-00172,Reduce discount depth,high,Pricing Governance Board,Approved,False,,True,2026-08-02T06:15:42.854809+00:00
+PRD-00055,Reduce discount depth,high,Pricing Governance Board,Approved,False,,True,2026-08-02T06:15:42.854876+00:00
+PRD-00165,Reduce discount depth,high,Pricing Governance Board,Approved,False,,True,2026-08-02T06:15:42.854924+00:00
+PRD-00098,Reduce discount depth,high,Pricing Governance Board,Approved,False,,True,2026-08-02T06:15:42.854969+00:00
+PRD-00216,Reduce discount depth,high,Pricing Governance Board,Approved,False,,True,2026-08-02T06:15:42.855016+00:00
+PRD-00039,Reduce discount depth,high,Pricing Governance Board,Approved,False,,True,2026-08-02T06:15:42.855061+00:00
+PRD-00148,Reduce discount depth,high,Pricing Governance Board,Overridden - recommendation not actioned,True,Insufficient data for this SKU,True,2026-08-02T06:15:42.855154+00:00
+PRD-00207,Reduce discount depth,high,Pricing Governance Board,Approved,False,,True,2026-08-02T06:15:42.855209+00:00
+PRD-00185,Reduce discount depth,high,Pricing Governance Board,Approved,False,,True,2026-08-02T06:15:42.855265+00:00
+PRD-00147,Reduce discount depth,high,Pricing Governance Board,Approved,False,,True,2026-08-02T06:15:42.855334+00:00
+PRD-00154,Reduce discount depth,high,Pricing Governance Board,Approved,False,,True,2026-08-02T06:15:42.855409+00:00
+PRD-00202,Reduce discount depth,high,Pricing Governance Board,Approved,False,,True,2026-08-02T06:15:42.855572+00:00
+PRD-00094,Reduce discount depth,high,Pricing Governance Board,Approved,False,,True,2026-08-02T06:15:42.855650+00:00
+PRD-00124,Reduce discount depth,high,Pricing Governance Board,Approved,False,,True,2026-08-02T06:15:42.855704+00:00
+PRD-00141,Reduce discount depth,high,Pricing Governance Board,Approved,False,,True,2026-08-02T06:15:42.855756+00:00
+PRD-00129,Reduce discount depth,high,Pricing Governance Board,Approved,False,,True,2026-08-02T06:15:42.855816+00:00
+PRD-00183,Reduce discount depth,high,Pricing Governance Board,Approved,False,,True,2026-08-02T06:15:42.855868+00:00
+PRD-00015,Reduce discount depth,high,Pricing Governance Board,Approved,False,,True,2026-08-02T06:15:42.855927+00:00
+PRD-00111,Reduce discount depth,high,Pricing Governance Board,Approved,False,,True,2026-08-02T06:15:42.855972+00:00
+PRD-00044,Reduce discount depth,high,Pricing Governance Board,Approved,False,,True,2026-08-02T06:15:42.856021+00:00
+PRD-00071,Reduce discount depth,high,Pricing Governance Board,Overridden - recommendation not actioned,True,Category strategy exception approved,True,2026-08-02T06:15:42.856129+00:00
+PRD-00142,Reduce discount depth,high,Pricing Governance Board,Approved,False,,True,2026-08-02T06:15:42.856176+00:00
+PRD-00159,Reduce discount depth,high,Pricing Governance Board,Overridden - recommendation not actioned,True,Insufficient data for this SKU,True,2026-08-02T06:15:42.856235+00:00
+PRD-00173,Reduce discount depth,high,Pricing Governance Board,Approved,False,,True,2026-08-02T06:15:42.856297+00:00
+PRD-00002,Reduce discount depth,high,Pricing Governance Board,Approved,False,,True,2026-08-02T06:15:42.856341+00:00
+PRD-00009,Reduce discount depth,high,Pricing Governance Board,Approved,False,,True,2026-08-02T06:15:42.856388+00:00
+PRD-00107,Reduce discount depth,high,Pricing Governance Board,Approved,False,,True,2026-08-02T06:15:42.856472+00:00
+PRD-00100,Reduce discount depth,high,Pricing Governance Board,Approved,False,,True,2026-08-02T06:15:42.856532+00:00
+PRD-00212,Reduce discount depth,high,Pricing Governance Board,Approved,False,,True,2026-08-02T06:15:42.856574+00:00
+PRD-00070,Reduce discount depth,high,Pricing Governance Board,Approved,False,,True,2026-08-02T06:15:42.856616+00:00
+PRD-00194,Reduce discount depth,high,Pricing Governance Board,Overridden - recommendation not actioned,True,Competitive response required,True,2026-08-02T06:15:42.856681+00:00
+PRD-00209,Reduce discount depth,high,Pricing Governance Board,Approved,False,,True,2026-08-02T06:15:42.856725+00:00
+PRD-00073,Reduce discount depth,high,Pricing Governance Board,Approved,False,,True,2026-08-02T06:15:42.856789+00:00
+PRD-00052,Reduce discount depth,high,Pricing Governance Board,Approved,False,,True,2026-08-02T06:15:42.856837+00:00
+PRD-00199,Reduce discount depth,high,Pricing Governance Board,Approved,False,,True,2026-08-02T06:15:42.856884+00:00
+PRD-00151,Reduce discount depth,high,Pricing Governance Board,Overridden - recommendation not actioned,True,Store-level operational constraint,True,2026-08-02T06:15:42.861004+00:00
+PRD-00137,Reduce discount depth,high,Pricing Governance Board,Overridden - recommendation not actioned,True,Category strategy exception approved,True,2026-08-02T06:15:42.861132+00:00
+PRD-00086,Reduce discount depth,high,Pricing Governance Board,Approved,False,,True,2026-08-02T06:15:42.861183+00:00
+PRD-00043,Reduce discount depth,high,Pricing Governance Board,Approved,False,,True,2026-08-02T06:15:42.861226+00:00
+PRD-00003,Reduce discount depth,high,Pricing Governance Board,Approved,False,,True,2026-08-02T06:15:42.861266+00:00
+PRD-00047,Reduce discount depth,high,Pricing Governance Board,Approved,False,,True,2026-08-02T06:15:42.861306+00:00
+PRD-00037,Reduce discount depth,high,Pricing Governance Board,Approved,False,,True,2026-08-02T06:15:42.861344+00:00
+PRD-00087,Reduce discount depth,high,Pricing Governance Board,Approved,False,,True,2026-08-02T06:15:42.861383+00:00
+PRD-00219,Reduce discount depth,high,Pricing Governance Board,Overridden - recommendation not actioned,True,Vendor-funded commitment already in place,True,2026-08-02T06:15:42.861468+00:00
+PRD-00076,Reduce discount depth,high,Pricing Governance Board,Approved,False,,True,2026-08-02T06:15:42.861528+00:00
+PRD-00089,Reduce discount depth,high,Pricing Governance Board,Approved,False,,True,2026-08-02T06:15:42.861571+00:00
+PRD-00127,Reduce discount depth,high,Pricing Governance Board,Approved,False,,True,2026-08-02T06:15:42.861611+00:00
+PRD-00188,Reduce discount depth,high,Pricing Governance Board,Approved,False,,True,2026-08-02T06:15:42.861651+00:00
+PRD-00080,Reduce discount depth,high,Pricing Governance Board,Overridden - recommendation not actioned,True,Insufficient data for this SKU,True,2026-08-02T06:15:42.861709+00:00
+PRD-00218,Reduce discount depth,high,Pricing Governance Board,Approved,False,,True,2026-08-02T06:15:42.861752+00:00
+PRD-00181,Reduce discount depth,high,Pricing Governance Board,Approved,False,,True,2026-08-02T06:15:42.861792+00:00
+PRD-00054,Reduce discount depth,high,Pricing Governance Board,Overridden - recommendation not actioned,True,Vendor-funded commitment already in place,True,2026-08-02T06:15:42.861847+00:00
+PRD-00119,Reduce discount depth,high,Pricing Governance Board,Approved,False,,True,2026-08-02T06:15:42.861889+00:00
+PRD-00017,Reduce discount depth,high,Pricing Governance Board,Approved,False,,True,2026-08-02T06:15:42.861930+00:00
+PRD-00108,Reduce discount depth,high,Pricing Governance Board,Approved,False,,True,2026-08-02T06:15:42.861969+00:00
+PRD-00176,Reduce discount depth,high,Pricing Governance Board,Approved,False,,True,2026-08-02T06:15:42.862008+00:00
+PRD-00133,Reduce discount depth,high,Pricing Governance Board,Approved,False,,True,2026-08-02T06:15:42.862048+00:00
+PRD-00171,Reduce discount depth,high,Pricing Governance Board,Approved,False,,True,2026-08-02T06:15:42.862087+00:00
+PRD-00116,Reduce discount depth,high,Pricing Governance Board,Overridden - recommendation not actioned,True,Category strategy exception approved,True,2026-08-02T06:15:42.862141+00:00
+PRD-00128,Reduce discount depth,high,Pricing Governance Board,Approved,False,,True,2026-08-02T06:15:42.862183+00:00
+PRD-00005,Reduce discount depth,high,Pricing Governance Board,Approved,False,,True,2026-08-02T06:15:42.862223+00:00
+PRD-00112,Reduce discount depth,high,Pricing Governance Board,Approved,False,,True,2026-08-02T06:15:42.862262+00:00
+PRD-00109,Reduce discount depth,high,Pricing Governance Board,Overridden - recommendation not actioned,True,Insufficient data for this SKU,True,2026-08-02T06:15:42.862316+00:00
+PRD-00193,Reduce discount depth,high,Pricing Governance Board,Approved,False,,True,2026-08-02T06:15:42.862358+00:00
+PRD-00013,Reduce discount depth,high,Pricing Governance Board,Approved,False,,True,2026-08-02T06:15:42.862398+00:00
+PRD-00099,Reduce discount depth,high,Pricing Governance Board,Approved,False,,True,2026-08-02T06:15:42.862466+00:00
+PRD-00132,Reduce discount depth,high,Pricing Governance Board,Approved,False,,True,2026-08-02T06:15:42.862525+00:00
+PRD-00058,Reduce discount depth,high,Pricing Governance Board,Approved,False,,True,2026-08-02T06:15:42.862566+00:00
+PRD-00121,Reduce discount depth,high,Pricing Governance Board,Overridden - recommendation not actioned,True,Category strategy exception approved,True,2026-08-02T06:15:42.862625+00:00
+PRD-00217,Reduce discount depth,high,Pricing Governance Board,Approved,False,,True,2026-08-02T06:15:42.862668+00:00
+PRD-00105,Reduce discount depth,high,Pricing Governance Board,Approved,False,,True,2026-08-02T06:15:42.862708+00:00
+PRD-00078,Reduce discount depth,high,Pricing Governance Board,Approved,False,,True,2026-08-02T06:15:42.862746+00:00
+PRD-00012,Reduce discount depth,high,Pricing Governance Board,Approved,False,,True,2026-08-02T06:15:42.862786+00:00
+PRD-00059,Reduce discount depth,high,Pricing Governance Board,Overridden - recommendation not actioned,True,Insufficient data for this SKU,True,2026-08-02T06:15:42.862842+00:00
+PRD-00034,Reduce discount depth,high,Pricing Governance Board,Approved,False,,True,2026-08-02T06:15:42.862884+00:00
+PRD-00201,Reduce discount depth,high,Pricing Governance Board,Approved,False,,True,2026-08-02T06:15:42.862924+00:00
+PRD-00204,Reduce discount depth,high,Pricing Governance Board,Approved,False,,True,2026-08-02T06:15:42.862963+00:00
+PRD-00220,Reduce discount depth,high,Pricing Governance Board,Approved,False,,True,2026-08-02T06:15:42.863003+00:00
+PRD-00061,Reduce discount depth,high,Pricing Governance Board,Approved,False,,True,2026-08-02T06:15:42.863042+00:00
+PRD-00096,Reduce discount depth,high,Pricing Governance Board,Approved,False,,True,2026-08-02T06:15:42.863081+00:00
+PRD-00187,Reduce discount depth,high,Pricing Governance Board,Approved,False,,True,2026-08-02T06:15:42.863120+00:00
+PRD-00065,Reduce discount depth,high,Pricing Governance Board,Approved,False,,True,2026-08-02T06:15:42.863158+00:00
+PRD-00033,Reduce discount depth,high,Pricing Governance Board,Approved,False,,True,2026-08-02T06:15:42.863197+00:00
+PRD-00169,Reduce discount depth,high,Pricing Governance Board,Overridden - recommendation not actioned,True,Competitive response required,True,2026-08-02T06:15:42.863253+00:00
+PRD-00045,Reduce discount depth,high,Pricing Governance Board,Approved,False,,True,2026-08-02T06:15:42.863296+00:00
+PRD-00097,Reduce discount depth,high,Pricing Governance Board,Approved,False,,True,2026-08-02T06:15:42.863335+00:00
+PRD-00004,Reduce discount depth,high,Pricing Governance Board,Approved,False,,True,2026-08-02T06:15:42.863375+00:00
+PRD-00085,Reduce discount depth,high,Pricing Governance Board,Approved,False,,True,2026-08-02T06:15:42.863413+00:00
+PRD-00145,Reduce discount depth,high,Pricing Governance Board,Approved,False,,True,2026-08-02T06:15:42.863485+00:00
+PRD-00158,Reduce discount depth,high,Pricing Governance Board,Overridden - recommendation not actioned,True,Store-level operational constraint,True,2026-08-02T06:15:42.863560+00:00
+PRD-00068,Reduce discount depth,high,Pricing Governance Board,Overridden - recommendation not actioned,True,Vendor-funded commitment already in place,True,2026-08-02T06:15:42.863620+00:00
+PRD-00134,Reduce discount depth,high,Pricing Governance Board,Overridden - recommendation not actioned,True,Insufficient data for this SKU,True,2026-08-02T06:15:42.863678+00:00
+PRD-00192,Reduce discount depth,high,Pricing Governance Board,Approved,False,,True,2026-08-02T06:15:42.863720+00:00
+PRD-00168,Reduce discount depth,high,Pricing Governance Board,Approved,False,,True,2026-08-02T06:15:42.863761+00:00
+PRD-00118,Reduce discount depth,high,Pricing Governance Board,Approved,False,,True,2026-08-02T06:15:42.863800+00:00
+PRD-00174,Reduce discount depth,high,Pricing Governance Board,Approved,False,,True,2026-08-02T06:15:42.863839+00:00
+PRD-00032,Reduce discount depth,high,Pricing Governance Board,Approved,False,,True,2026-08-02T06:15:42.863879+00:00
+PRD-00164,Reduce discount depth,high,Pricing Governance Board,Approved,False,,True,2026-08-02T06:15:42.863918+00:00
+PRD-00155,Reduce discount depth,high,Pricing Governance Board,Approved,False,,True,2026-08-02T06:15:42.863958+00:00
+PRD-00126,Reduce discount depth,high,Pricing Governance Board,Approved,False,,True,2026-08-02T06:15:42.863995+00:00
+PRD-00081,Reduce discount depth,medium,Category Manager,Approved,False,,True,2026-08-02T06:15:42.864035+00:00
+PRD-00069,Reduce discount depth,medium,Category Manager,Approved,False,,True,2026-08-02T06:15:42.864074+00:00
+PRD-00048,Reduce discount depth,medium,Category Manager,Approved,False,,True,2026-08-02T06:15:42.864112+00:00
+PRD-00025,Reduce discount depth,medium,Category Manager,Overridden - recommendation not actioned,True,Category strategy exception approved,True,2026-08-02T06:15:42.864167+00:00
+PRD-00042,Reduce discount depth,medium,Category Manager,Approved,False,,True,2026-08-02T06:15:42.864210+00:00
+PRD-00144,Reduce discount depth,medium,Category Manager,Overridden - recommendation not actioned,True,Insufficient data for this SKU,True,2026-08-02T06:15:42.864265+00:00
+PRD-00180,Reduce discount depth,medium,Category Manager,Approved,False,,True,2026-08-02T06:15:42.864309+00:00
+PRD-00198,Reduce discount depth,medium,Category Manager,Overridden - recommendation not actioned,True,Store-level operational constraint,True,2026-08-02T06:15:42.864364+00:00
+PRD-00136,Reduce discount depth,medium,Category Manager,Approved,False,,True,2026-08-02T06:15:42.864407+00:00
+PRD-00130,Reduce discount depth,medium,Category Manager,Approved,False,,True,2026-08-02T06:15:42.864476+00:00
+PRD-00206,Reduce discount depth,medium,Category Manager,Overridden - recommendation not actioned,True,Category strategy exception approved,True,2026-08-02T06:15:42.864554+00:00
+PRD-00135,Reduce discount depth,medium,Category Manager,Approved,False,,True,2026-08-02T06:15:42.864599+00:00
+PRD-00191,Reduce discount depth,medium,Category Manager,Approved,False,,True,2026-08-02T06:15:42.864639+00:00
+PRD-00079,Reduce discount depth,medium,Category Manager,Approved,False,,True,2026-08-02T06:15:42.864678+00:00
+PRD-00139,Reduce discount depth,medium,Category Manager,Approved,False,,True,2026-08-02T06:15:42.864716+00:00
+PRD-00027,Reduce discount depth,medium,Category Manager,Approved,False,,True,2026-08-02T06:15:42.864756+00:00
+PRD-00160,Reduce discount depth,medium,Category Manager,Approved,False,,True,2026-08-02T06:15:42.864795+00:00
+PRD-00150,Reduce discount depth,medium,Category Manager,Overridden - recommendation not actioned,True,Store-level operational constraint,True,2026-08-02T06:15:42.864849+00:00
+PRD-00178,Reduce discount depth,medium,Category Manager,Approved,False,,True,2026-08-02T06:15:42.864892+00:00
+PRD-00053,Reduce discount depth,medium,Category Manager,Approved,False,,True,2026-08-02T06:15:42.864930+00:00
+PRD-00140,Reduce discount depth,medium,Category Manager,Approved,False,,True,2026-08-02T06:15:42.865009+00:00
+PRD-00122,Reduce discount depth,medium,Category Manager,Approved,False,,True,2026-08-02T06:15:42.865063+00:00
+PRD-00143,Reduce discount depth,medium,Category Manager,Approved,False,,True,2026-08-02T06:15:42.865104+00:00
+PRD-00056,Reduce discount depth,medium,Category Manager,Approved,False,,True,2026-08-02T06:15:42.865143+00:00
+PRD-00186,Reduce discount depth,medium,Category Manager,Approved,False,,True,2026-08-02T06:15:42.865182+00:00
+PRD-00195,Reduce discount depth,medium,Category Manager,Approved,False,,True,2026-08-02T06:15:42.865222+00:00
+PRD-00157,Reduce discount depth,medium,Category Manager,Approved,False,,True,2026-08-02T06:15:42.865262+00:00
+PRD-00138,Reduce discount depth,medium,Category Manager,Approved,False,,True,2026-08-02T06:15:42.865302+00:00
+PRD-00184,Reduce discount depth,medium,Category Manager,Approved,False,,True,2026-08-02T06:15:42.865341+00:00
+PRD-00029,Reduce discount depth,medium,Category Manager,Approved,False,,True,2026-08-02T06:15:42.865381+00:00
+PRD-00067,Reduce discount depth,medium,Category Manager,Approved,False,,True,2026-08-02T06:15:42.865420+00:00
+PRD-00167,Reduce discount depth,medium,Category Manager,Approved,False,,True,2026-08-02T06:15:42.865492+00:00
+PRD-00175,Reduce discount depth,medium,Category Manager,Approved,False,,True,2026-08-02T06:15:42.865550+00:00
+PRD-00114,Reduce discount depth,medium,Category Manager,Approved,False,,True,2026-08-02T06:15:42.865592+00:00
+PRD-00016,Re-test with tighter targeting,medium,Category Manager,Approved,False,,True,2026-08-02T06:15:42.865632+00:00
+PRD-00156,Reduce discount depth,medium,Category Manager,Overridden - recommendation not actioned,True,Vendor-funded commitment already in place,True,2026-08-02T06:15:42.865697+00:00
+PRD-00028,Re-test with tighter targeting,medium,Category Manager,Approved,False,,True,2026-08-02T06:15:42.865741+00:00
+PRD-00153,Reduce discount depth,medium,Category Manager,Approved,False,,True,2026-08-02T06:15:42.865781+00:00
+PRD-00146,Reduce discount depth,medium,Category Manager,Approved,False,,True,2026-08-02T06:15:42.865821+00:00
+PRD-00063,Re-test with tighter targeting,medium,Category Manager,Approved,False,,True,2026-08-02T06:15:42.865859+00:00
+PRD-00182,Reduce discount depth,medium,Category Manager,Approved,False,,True,2026-08-02T06:15:42.865899+00:00
+PRD-00082,Reduce discount depth,medium,Category Manager,Approved,False,,True,2026-08-02T06:15:42.865938+00:00
+PRD-00075,Reduce discount depth,medium,Category Manager,Approved,False,,True,2026-08-02T06:15:42.865976+00:00
+PRD-00088,Reduce discount depth,medium,Category Manager,Approved,False,,True,2026-08-02T06:15:42.866015+00:00
+PRD-00123,Reduce discount depth,medium,Category Manager,Approved,False,,True,2026-08-02T06:15:42.866055+00:00
+PRD-00019,Re-test with tighter targeting,medium,Category Manager,Approved,False,,True,2026-08-02T06:15:42.866094+00:00
+PRD-00149,Reduce discount depth,medium,Category Manager,Approved,False,,True,2026-08-02T06:15:42.866133+00:00
+PRD-00189,Reduce discount depth,medium,Category Manager,Overridden - recommendation not actioned,True,Insufficient data for this SKU,True,2026-08-02T06:15:42.866189+00:00
+PRD-00162,Reduce discount depth,medium,Category Manager,Approved,False,,True,2026-08-02T06:15:42.866232+00:00
+PRD-00038,Maintain current approach,low,Automated (self-service),Auto-approved,False,,True,2026-08-02T06:15:42.866273+00:00
+PRD-00024,Maintain current approach,low,Automated (self-service),Auto-approved,False,,True,2026-08-02T06:15:42.866312+00:00
+PRD-00102,Maintain current approach,low,Automated (self-service),Auto-approved,False,,True,2026-08-02T06:15:42.866350+00:00
+PRD-00104,Maintain current approach,low,Automated (self-service),Auto-approved,False,,True,2026-08-02T06:15:42.866389+00:00
+PRD-00064,Maintain current approach,low,Automated (self-service),Auto-approved,False,,True,2026-08-02T06:15:42.866427+00:00
+PRD-00006,Maintain current approach,low,Automated (self-service),Auto-approved,False,,True,2026-08-02T06:15:42.866502+00:00
+PRD-00101,Maintain current approach,low,Automated (self-service),Auto-approved,False,,True,2026-08-02T06:15:42.866552+00:00
+PRD-00062,Maintain current approach,low,Automated (self-service),Auto-approved,False,,True,2026-08-02T06:15:42.866593+00:00
+PRD-00060,Maintain current approach,low,Automated (self-service),Auto-approved,False,,True,2026-08-02T06:15:42.866633+00:00
+PRD-00030,Maintain current approach,low,Automated (self-service),Auto-approved,False,,True,2026-08-02T06:15:42.866671+00:00
+PRD-00018,Maintain current approach,low,Automated (self-service),Auto-approved,False,,True,2026-08-02T06:15:42.866710+00:00
+PRD-00031,Maintain current approach,low,Automated (self-service),Auto-approved,False,,True,2026-08-02T06:15:42.866750+00:00
+PRD-00001,Maintain current approach,low,Automated (self-service),Auto-approved,False,,True,2026-08-02T06:15:42.866789+00:00
+PRD-00035,Maintain current approach,low,Automated (self-service),Auto-approved,False,,True,2026-08-02T06:15:42.866827+00:00
+PRD-00215,Test deeper discount,low,Automated (self-service),Auto-approved,False,,True,2026-08-02T06:15:42.866867+00:00
+PRD-00020,Maintain current approach,low,Automated (self-service),Auto-approved,False,,True,2026-08-02T06:15:42.866905+00:00
+PRD-00203,Test deeper discount,low,Automated (self-service),Auto-approved,False,,True,2026-08-02T06:15:42.866944+00:00
+PRD-00091,Test deeper discount,low,Automated (self-service),Auto-approved,False,,True,2026-08-02T06:15:42.866982+00:00
+PRD-00014,Test deeper discount,low,Automated (self-service),Auto-approved,False,,True,2026-08-02T06:15:42.867020+00:00
+PRD-00214,Maintain current approach,low,Automated (self-service),Auto-approved,False,,True,2026-08-02T06:15:42.867058+00:00
+PRD-00022,Maintain current approach,low,Automated (self-service),Auto-approved,False,,True,2026-08-02T06:15:42.867096+00:00
+PRD-00208,Test deeper discount,low,Automated (self-service),Auto-approved,False,,True,2026-08-02T06:15:42.867134+00:00
+PRD-00211,Test deeper discount,low,Automated (self-service),Auto-approved,False,,True,2026-08-02T06:15:42.867172+00:00
+PRD-00011,Maintain current approach,low,Automated (self-service),Auto-approved,False,,True,2026-08-02T06:15:42.867210+00:00
+PRD-00008,Test deeper discount,low,Automated (self-service),Auto-approved,False,,True,2026-08-02T06:15:42.867250+00:00
+PRD-00021,Maintain current approach,low,Automated (self-service),Auto-approved,False,,True,2026-08-02T06:15:42.867288+00:00
+PRD-00221,Maintain current approach,low,Automated (self-service),Auto-approved,False,,True,2026-08-02T06:15:42.867327+00:00
+PRD-00023,Test deeper discount,low,Automated (self-service),Auto-approved,False,,True,2026-08-02T06:15:42.867366+00:00
+PRD-00103,Maintain current approach,low,Automated (self-service),Auto-approved,False,,True,2026-08-02T06:15:42.867404+00:00

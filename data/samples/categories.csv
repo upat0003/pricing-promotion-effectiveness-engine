@@ -1,0 +1,11 @@
+category_id,category_name,department,category_manager,target_margin_pct
+CAT-01,Beverages,Grocery,Beverages Category Lead,0.24
+CAT-02,Snacks & Confectionery,Grocery,Snacks Category Lead,0.28
+CAT-03,Dairy & Chilled,Fresh,Dairy Category Lead,0.22
+CAT-04,Bakery,Fresh,Bakery Category Lead,0.3
+CAT-05,Frozen Foods,Frozen,Frozen Category Lead,0.26
+CAT-06,Health & Beauty,Health,Health Category Lead,0.42
+CAT-07,Household & Cleaning,Home,Household Category Lead,0.34
+CAT-08,Pet Care,Home,Pet Category Lead,0.32
+CAT-09,Baby Care,Health,Baby Category Lead,0.3
+CAT-10,General Merchandise,Non-Food,General Category Lead,0.36

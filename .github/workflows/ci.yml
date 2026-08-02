@@ -1,0 +1,34 @@
+name: quality-gate
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+      - run: pip install -r requirements.txt ruff
+      - name: Lint
+        run: ruff check python tests --line-length 130
+      - name: Validate config and governance YAML
+        run: |
+          python -c "import yaml; [yaml.safe_load(open(f)) for f in ['configs/config.yml','configs/logging.yml','configs/monitoring.yml','governance/data_quality_rules.yml']]"
+      - name: Validate Power BI JSON
+        run: |
+          python -c "import json; json.load(open('powerbi/Templates/pages.json')); json.load(open('powerbi/theme.json'))"
+      - name: Unit tests
+        run: pytest -q
+      - name: Full pipeline smoke run (dev-scale synthetic data)
+        run: python -m python.pipeline
+      - name: Render Power BI screenshots
+        run: python powerbi/Templates/render_mockups.py
+      - name: Check screenshot count
+        run: |
+          test "$(ls powerbi/Screenshots/*.png | wc -l)" -eq 8
+          test "$(ls powerbi/Mockups/*.png | wc -l)" -eq 8

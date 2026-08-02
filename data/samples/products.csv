@@ -1,0 +1,222 @@
+product_id,sku,product_name,category_id,brand,pack_size,base_list_price,base_unit_cost,launch_date,status
+PRD-00001,SKU100001,Beverages Multipack 4 #1,CAT-01,PureLine,Multipack 4,5.98,4.24,2025-05-09,Active
+PRD-00002,SKU100002,Beverages Single #2,CAT-01,Northfield,Single,6.23,4.35,2024-06-13,Active
+PRD-00003,SKU100003,Beverages Multipack 6 #3,CAT-01,Harvest Co,Multipack 6,4.07,3.15,2024-07-11,Active
+PRD-00004,SKU100004,Beverages Multipack 6 #4,CAT-01,Harvest Co,Multipack 6,6.39,3.99,2024-07-16,Active
+PRD-00005,SKU100005,Beverages Multipack 4 #5,CAT-01,Harvest Co,Multipack 4,5.88,4.18,2023-01-27,Active
+PRD-00006,SKU100006,Beverages Single #6,CAT-01,EverydayValue (Own Brand),Single,2.76,2.02,2023-02-17,Active
+PRD-00007,SKU100007,Beverages Multipack 6 #7,CAT-01,EverydayValue (Own Brand),Multipack 6,4.51,3.07,2023-09-03,Active
+PRD-00008,SKU100008,Beverages Single #8,CAT-01,Northfield,Single,4.27,3.19,2024-04-27,Active
+PRD-00009,SKU100009,Beverages Multipack 6 #9,CAT-01,PureLine,Multipack 6,4.27,3.15,2024-10-10,Active
+PRD-00010,SKU100010,Beverages Single #10,CAT-01,Solstice Foods,Single,5.36,3.5,2023-06-28,Active
+PRD-00011,SKU100011,Beverages Family 12 #11,CAT-01,BlueRidge,Family 12,5.37,3.28,2023-04-14,Active
+PRD-00012,SKU100012,Beverages Multipack 4 #12,CAT-01,BlueRidge,Multipack 4,3.49,2.17,2022-12-13,Active
+PRD-00013,SKU100013,Beverages Multipack 4 #13,CAT-01,Harvest Co,Multipack 4,5.19,2.95,2023-10-25,Active
+PRD-00014,SKU100014,Beverages Single #14,CAT-01,Solstice Foods,Single,6.23,4.26,2024-12-08,Active
+PRD-00015,SKU100015,Beverages Multipack 4 #15,CAT-01,EverydayValue (Own Brand),Multipack 4,4.58,3.51,2024-05-09,Active
+PRD-00016,SKU100016,Beverages Multipack 6 #16,CAT-01,EverydayValue (Own Brand),Multipack 6,6.12,3.56,2023-05-23,Active
+PRD-00017,SKU100017,Beverages Single #17,CAT-01,PureLine,Single,6.19,3.73,2024-02-09,Active
+PRD-00018,SKU100018,Beverages Single #18,CAT-01,BlueRidge,Single,4.68,2.85,2024-11-18,Active
+PRD-00019,SKU100019,Beverages Family 12 #19,CAT-01,PureLine,Family 12,6.11,4.09,2023-06-01,Active
+PRD-00020,SKU100020,Beverages Family 12 #20,CAT-01,EverydayValue (Own Brand),Family 12,3.64,2.11,2024-07-25,Active
+PRD-00021,SKU100021,Beverages Multipack 6 #21,CAT-01,Northfield,Multipack 6,6.4,4.26,2024-06-11,Active
+PRD-00022,SKU100022,Beverages Multipack 6 #22,CAT-01,Solstice Foods,Multipack 6,4.93,2.94,2023-03-26,Active
+PRD-00023,SKU100023,Snacks Single #23,CAT-02,Northfield,Single,3.92,2.76,2022-10-15,Discontinued
+PRD-00024,SKU100024,Snacks Single #24,CAT-02,EverydayValue (Own Brand),Single,3.7,2.86,2025-01-26,Active
+PRD-00025,SKU100025,Snacks Single #25,CAT-02,EverydayValue (Own Brand),Single,5.03,3.69,2023-07-19,Active
+PRD-00026,SKU100026,Snacks Multipack 4 #26,CAT-02,Northfield,Multipack 4,4.45,3.34,2024-06-05,Active
+PRD-00027,SKU100027,Snacks Multipack 4 #27,CAT-02,EverydayValue (Own Brand),Multipack 4,2.81,2.08,2022-10-18,Active
+PRD-00028,SKU100028,Snacks Single #28,CAT-02,EverydayValue (Own Brand),Single,2.52,1.49,2023-05-15,Active
+PRD-00029,SKU100029,Snacks Family 12 #29,CAT-02,BlueRidge,Family 12,2.48,1.47,2023-08-19,Active
+PRD-00030,SKU100030,Snacks Single #30,CAT-02,Solstice Foods,Single,5.04,2.83,2022-12-25,Active
+PRD-00031,SKU100031,Snacks Multipack 4 #31,CAT-02,PureLine,Multipack 4,4.86,2.83,2022-12-12,Active
+PRD-00032,SKU100032,Snacks Single #32,CAT-02,EverydayValue (Own Brand),Single,3.89,2.51,2024-02-13,Active
+PRD-00033,SKU100033,Snacks Bulk 24 #33,CAT-02,EverydayValue (Own Brand),Bulk 24,5.31,3.51,2022-12-20,Active
+PRD-00034,SKU100034,Snacks Single #34,CAT-02,Harvest Co,Single,4.72,2.82,2025-01-26,Active
+PRD-00035,SKU100035,Snacks Single #35,CAT-02,Harvest Co,Single,5.37,3.12,2023-07-30,Active
+PRD-00036,SKU100036,Snacks Multipack 4 #36,CAT-02,EverydayValue (Own Brand),Multipack 4,2.65,1.83,2023-08-17,Active
+PRD-00037,SKU100037,Snacks Multipack 4 #37,CAT-02,PureLine,Multipack 4,4.28,3.27,2024-10-12,Active
+PRD-00038,SKU100038,Snacks Single #38,CAT-02,Harvest Co,Single,5.25,3.81,2024-03-29,Active
+PRD-00039,SKU100039,Snacks Single #39,CAT-02,Northfield,Single,4.7,3.19,2023-11-06,Active
+PRD-00040,SKU100040,Snacks Single #40,CAT-02,BlueRidge,Single,5.1,3.55,2023-05-11,Discontinued
+PRD-00041,SKU100041,Snacks Multipack 4 #41,CAT-02,EverydayValue (Own Brand),Multipack 4,3.77,2.34,2024-09-22,Active
+PRD-00042,SKU100042,Snacks Single #42,CAT-02,PureLine,Single,5.58,3.92,2022-11-08,Discontinued
+PRD-00043,SKU100043,Snacks Single #43,CAT-02,PureLine,Single,5.29,3.71,2024-11-13,Active
+PRD-00044,SKU100044,Snacks Single #44,CAT-02,PureLine,Single,4.94,3.77,2022-12-29,Discontinued
+PRD-00045,SKU100045,Dairy Multipack 6 #45,CAT-03,Solstice Foods,Multipack 6,6.21,4.63,2024-07-13,Active
+PRD-00046,SKU100046,Dairy Single #46,CAT-03,Harvest Co,Single,6.14,3.44,2024-07-30,Active
+PRD-00047,SKU100047,Dairy Multipack 6 #47,CAT-03,Northfield,Multipack 6,6.24,4.25,2025-07-03,Active
+PRD-00048,SKU100048,Dairy Bulk 24 #48,CAT-03,Harvest Co,Bulk 24,4.0,2.67,2024-09-15,Active
+PRD-00049,SKU100049,Dairy Multipack 4 #49,CAT-03,Northfield,Multipack 4,6.23,4.02,2023-08-04,Active
+PRD-00050,SKU100050,Dairy Single #50,CAT-03,Solstice Foods,Single,5.94,4.04,2023-06-09,Active
+PRD-00051,SKU100051,Dairy Multipack 4 #51,CAT-03,Northfield,Multipack 4,4.97,3.32,2025-01-26,Active
+PRD-00052,SKU100052,Dairy Single #52,CAT-03,PureLine,Single,7.16,4.75,2022-12-26,Active
+PRD-00053,SKU100053,Dairy Single #53,CAT-03,EverydayValue (Own Brand),Single,6.72,3.72,2025-01-26,Active
+PRD-00054,SKU100054,Dairy Single #54,CAT-03,EverydayValue (Own Brand),Single,7.71,6.01,2023-05-09,Active
+PRD-00055,SKU100055,Dairy Single #55,CAT-03,EverydayValue (Own Brand),Single,5.73,3.36,2022-08-20,Active
+PRD-00056,SKU100056,Dairy Multipack 4 #56,CAT-03,EverydayValue (Own Brand),Multipack 4,5.12,2.91,2023-11-15,Active
+PRD-00057,SKU100057,Dairy Single #57,CAT-03,EverydayValue (Own Brand),Single,4.66,3.09,2024-10-15,Active
+PRD-00058,SKU100058,Dairy Multipack 6 #58,CAT-03,Harvest Co,Multipack 6,6.82,3.84,2024-03-08,Active
+PRD-00059,SKU100059,Dairy Multipack 4 #59,CAT-03,PureLine,Multipack 4,7.49,5.13,2023-10-21,Active
+PRD-00060,SKU100060,Dairy Multipack 4 #60,CAT-03,BlueRidge,Multipack 4,4.13,2.59,2022-10-13,Active
+PRD-00061,SKU100061,Dairy Single #61,CAT-03,EverydayValue (Own Brand),Single,6.54,4.55,2023-11-08,Active
+PRD-00062,SKU100062,Dairy Multipack 6 #62,CAT-03,BlueRidge,Multipack 6,7.29,4.2,2023-09-03,Active
+PRD-00063,SKU100063,Dairy Multipack 6 #63,CAT-03,EverydayValue (Own Brand),Multipack 6,6.76,4.26,2023-02-20,Active
+PRD-00064,SKU100064,Dairy Single #64,CAT-03,BlueRidge,Single,6.96,3.96,2022-10-15,Active
+PRD-00065,SKU100065,Dairy Single #65,CAT-03,EverydayValue (Own Brand),Single,6.41,4.58,2025-01-26,Active
+PRD-00066,SKU100066,Dairy Multipack 4 #66,CAT-03,EverydayValue (Own Brand),Multipack 4,7.25,4.0,2024-12-02,Active
+PRD-00067,SKU100067,Bakery Family 12 #67,CAT-04,EverydayValue (Own Brand),Family 12,4.33,3.23,2024-01-17,Active
+PRD-00068,SKU100068,Bakery Single #68,CAT-04,EverydayValue (Own Brand),Single,5.83,4.29,2024-01-08,Active
+PRD-00069,SKU100069,Bakery Multipack 4 #69,CAT-04,Harvest Co,Multipack 4,4.51,3.43,2024-02-14,Active
+PRD-00070,SKU100070,Bakery Multipack 4 #70,CAT-04,Northfield,Multipack 4,4.32,2.79,2023-09-14,Active
+PRD-00071,SKU100071,Bakery Family 12 #71,CAT-04,Northfield,Family 12,5.07,3.65,2024-04-11,Active
+PRD-00072,SKU100072,Bakery Single #72,CAT-04,BlueRidge,Single,5.2,3.81,2023-11-09,Active
+PRD-00073,SKU100073,Bakery Multipack 6 #73,CAT-04,BlueRidge,Multipack 6,3.67,2.5,2022-09-18,Active
+PRD-00074,SKU100074,Bakery Single #74,CAT-04,BlueRidge,Single,3.09,1.88,2023-10-06,Active
+PRD-00075,SKU100075,Bakery Single #75,CAT-04,Northfield,Single,5.75,3.44,2023-12-31,Discontinued
+PRD-00076,SKU100076,Bakery Multipack 4 #76,CAT-04,EverydayValue (Own Brand),Multipack 4,4.91,3.08,2022-12-27,Active
+PRD-00077,SKU100077,Bakery Multipack 6 #77,CAT-04,Solstice Foods,Multipack 6,3.85,2.41,2023-11-23,Active
+PRD-00078,SKU100078,Bakery Family 12 #78,CAT-04,EverydayValue (Own Brand),Family 12,2.96,1.76,2023-07-07,Active
+PRD-00079,SKU100079,Bakery Single #79,CAT-04,PureLine,Single,6.38,4.42,2022-12-14,Active
+PRD-00080,SKU100080,Bakery Bulk 24 #80,CAT-04,Harvest Co,Bulk 24,4.39,3.23,2023-07-24,Active
+PRD-00081,SKU100081,Bakery Single #81,CAT-04,EverydayValue (Own Brand),Single,4.33,2.4,2023-04-21,Active
+PRD-00082,SKU100082,Bakery Single #82,CAT-04,,Single,3.51,2.49,2022-08-18,Discontinued
+PRD-00083,SKU100083,Bakery Single #83,CAT-04,Solstice Foods,Single,6.56,4.94,2024-05-04,Active
+PRD-00084,SKU100084,Bakery Multipack 6 #84,CAT-04,Harvest Co,Multipack 6,3.0,2.06,2025-10-06,Active
+PRD-00085,SKU100085,Bakery Multipack 6 #85,CAT-04,Northfield,Multipack 6,5.86,3.99,2025-01-26,Active
+PRD-00086,SKU100086,Bakery Multipack 4 #86,CAT-04,PureLine,Multipack 4,4.58,2.62,2023-05-14,Active
+PRD-00087,SKU100087,Bakery Family 12 #87,CAT-04,EverydayValue (Own Brand),Family 12,6.62,3.96,2022-11-24,Active
+PRD-00088,SKU100088,Bakery Multipack 6 #88,CAT-04,Harvest Co,Multipack 6,5.23,3.0,2025-01-26,Active
+PRD-00089,SKU100089,Frozen Single #89,CAT-05,PureLine,Single,11.94,7.61,2025-01-26,Active
+PRD-00090,SKU100090,Frozen Single #90,CAT-05,Solstice Foods,Single,9.29,7.11,2024-02-03,Active
+PRD-00091,SKU100091,Frozen Single #91,CAT-05,Harvest Co,Single,11.77,7.13,2022-11-22,Active
+PRD-00092,SKU100092,Frozen Multipack 4 #92,CAT-05,Solstice Foods,Multipack 4,6.89,3.86,2026-07-07,Active
+PRD-00093,SKU100093,Frozen Single #93,CAT-05,EverydayValue (Own Brand),Single,10.44,7.85,2025-01-26,Active
+PRD-00094,SKU100094,Frozen Single #94,CAT-05,EverydayValue (Own Brand),Single,8.95,5.12,2023-09-13,Active
+PRD-00095,SKU100095,Frozen Multipack 4 #95,CAT-05,PureLine,Multipack 4,10.23,6.32,2023-03-07,Active
+PRD-00096,SKU100096,Frozen Family 12 #96,CAT-05,EverydayValue (Own Brand),Family 12,5.77,3.53,2024-01-03,Active
+PRD-00097,SKU100097,Frozen Family 12 #97,CAT-05,PureLine,Family 12,7.45,5.01,2024-08-09,Active
+PRD-00098,SKU100098,Frozen Multipack 4 #98,CAT-05,Solstice Foods,Multipack 4,8.79,5.92,2024-09-09,Active
+PRD-00099,SKU100099,Frozen Multipack 4 #99,CAT-05,EverydayValue (Own Brand),Multipack 4,6.53,3.97,2022-10-22,Active
+PRD-00100,SKU100100,Frozen Multipack 4 #100,CAT-05,Northfield,Multipack 4,6.38,4.96,2023-11-16,Active
+PRD-00101,SKU100101,Frozen Single #101,CAT-05,EverydayValue (Own Brand),Single,10.65,7.38,2024-06-26,Active
+PRD-00102,SKU100102,Frozen Bulk 24 #102,CAT-05,EverydayValue (Own Brand),Bulk 24,7.04,3.97,2024-08-17,Active
+PRD-00103,SKU100103,Frozen Multipack 6 #103,CAT-05,Northfield,Multipack 6,8.31,5.83,2022-09-23,Active
+PRD-00104,SKU100104,Frozen Single #104,CAT-05,PureLine,Single,8.23,6.21,2025-01-26,Active
+PRD-00105,SKU100105,Frozen Single #105,CAT-05,BlueRidge,Single,10.25,6.59,2023-10-12,Active
+PRD-00106,SKU100106,Frozen Single #106,CAT-05,,Single,8.16,4.72,2023-06-06,Active
+PRD-00107,SKU100107,Frozen Multipack 6 #107,CAT-05,EverydayValue (Own Brand),Multipack 6,11.11,6.74,2024-05-02,Active
+PRD-00108,SKU100108,Frozen Single #108,CAT-05,BlueRidge,Single,8.88,6.31,2024-05-20,Active
+PRD-00109,SKU100109,Frozen Multipack 6 #109,CAT-05,Northfield,Multipack 6,5.23,3.36,2023-12-07,Active
+PRD-00110,SKU100110,Frozen Multipack 4 #110,CAT-05,Solstice Foods,Multipack 4,9.51,5.96,2025-10-20,Active
+PRD-00111,SKU100111,Health Multipack 6 #111,CAT-06,PureLine,Multipack 6,16.7,11.03,2023-06-16,Active
+PRD-00112,SKU100112,Health Single #112,CAT-06,Northfield,Single,17.31,12.94,2024-03-10,Active
+PRD-00113,SKU100113,Health Single #113,CAT-06,PureLine,Single,12.51,9.76,2023-12-26,Active
+PRD-00114,SKU100114,Health Single #114,CAT-06,EverydayValue (Own Brand),Single,17.02,10.42,2024-09-21,Active
+PRD-00115,SKU100115,Health Multipack 4 #115,CAT-06,Solstice Foods,Multipack 4,15.84,11.09,2025-01-26,Active
+PRD-00116,SKU100116,Health Single #116,CAT-06,BlueRidge,Single,13.31,8.62,2024-02-24,Active
+PRD-00117,SKU100117,Health Single #117,CAT-06,Northfield,Single,16.55,12.15,2026-07-17,Active
+PRD-00118,SKU100118,Health Multipack 4 #118,CAT-06,EverydayValue (Own Brand),Multipack 4,8.88,4.99,2023-02-23,Discontinued
+PRD-00119,SKU100119,Health Single #119,CAT-06,EverydayValue (Own Brand),Single,17.81,13.17,2024-10-08,Active
+PRD-00120,SKU100120,Health Multipack 4 #120,CAT-06,PureLine,Multipack 4,16.57,10.88,2024-06-29,Active
+PRD-00121,SKU100121,Health Single #121,CAT-06,EverydayValue (Own Brand),Single,17.38,11.16,2023-06-08,Active
+PRD-00122,SKU100122,Health Family 12 #122,CAT-06,BlueRidge,Family 12,10.29,6.18,2023-03-29,Active
+PRD-00123,SKU100123,Health Single #123,CAT-06,Harvest Co,Single,8.68,5.98,2023-12-29,Active
+PRD-00124,SKU100124,Health Single #124,CAT-06,Northfield,Single,14.0,8.71,2024-10-31,Discontinued
+PRD-00125,SKU100125,Health Single #125,CAT-06,Harvest Co,Single,18.14,11.94,2026-07-01,Active
+PRD-00126,SKU100126,Health Multipack 6 #126,CAT-06,EverydayValue (Own Brand),Multipack 6,10.53,6.03,2024-07-27,Active
+PRD-00127,SKU100127,Health Single #127,CAT-06,Northfield,Single,12.15,7.42,2022-11-16,Active
+PRD-00128,SKU100128,Health Multipack 4 #128,CAT-06,EverydayValue (Own Brand),Multipack 4,9.5,7.09,2023-09-27,Active
+PRD-00129,SKU100129,Health Bulk 24 #129,CAT-06,Northfield,Bulk 24,14.61,10.75,2025-07-31,Active
+PRD-00130,SKU100130,Health Single #130,CAT-06,Northfield,Single,14.7,8.52,2024-09-29,Active
+PRD-00131,SKU100131,Health Multipack 4 #131,CAT-06,Northfield,Multipack 4,15.25,11.64,2024-03-16,Active
+PRD-00132,SKU100132,Health Multipack 4 #132,CAT-06,Harvest Co,Multipack 4,11.73,7.39,2024-08-05,Active
+PRD-00133,SKU100133,Household Multipack 6 #133,CAT-07,Solstice Foods,Multipack 6,8.11,6.0,2023-05-26,Active
+PRD-00134,SKU100134,Household Multipack 4 #134,CAT-07,BlueRidge,Multipack 4,6.02,3.36,2024-12-04,Active
+PRD-00135,SKU100135,Household Single #135,CAT-07,Solstice Foods,Single,12.49,7.82,2023-08-24,Active
+PRD-00136,SKU100136,Household Multipack 4 #136,CAT-07,Solstice Foods,Multipack 4,13.97,10.78,2023-07-29,Active
+PRD-00137,SKU100137,Household Multipack 4 #137,CAT-07,PureLine,Multipack 4,10.65,8.27,2024-02-10,Active
+PRD-00138,SKU100138,Household Single #138,CAT-07,PureLine,Single,8.5,6.38,2023-11-20,Active
+PRD-00139,SKU100139,Household Multipack 4 #139,CAT-07,Northfield,Multipack 4,6.31,4.14,2024-08-28,Active
+PRD-00140,SKU100140,Household Single #140,CAT-07,BlueRidge,Single,12.68,9.81,2022-11-30,Active
+PRD-00141,SKU100141,Household Multipack 4 #141,CAT-07,EverydayValue (Own Brand),Multipack 4,14.21,10.95,2024-04-09,Active
+PRD-00142,SKU100142,Household Single #142,CAT-07,PureLine,Single,6.48,4.8,2022-10-23,Active
+PRD-00143,SKU100143,Household Bulk 24 #143,CAT-07,EverydayValue (Own Brand),Bulk 24,8.55,5.08,2025-12-05,Active
+PRD-00144,SKU100144,Household Bulk 24 #144,CAT-07,PureLine,Bulk 24,12.95,9.93,2023-09-10,Active
+PRD-00145,SKU100145,Household Multipack 4 #145,CAT-07,Harvest Co,Multipack 4,9.76,6.23,2024-10-10,Active
+PRD-00146,SKU100146,Household Multipack 4 #146,CAT-07,BlueRidge,Multipack 4,6.27,3.68,2025-09-08,Active
+PRD-00147,SKU100147,Household Single #147,CAT-07,BlueRidge,Single,6.39,3.74,2023-08-21,Active
+PRD-00148,SKU100148,Household Multipack 6 #148,CAT-07,EverydayValue (Own Brand),Multipack 6,11.1,8.31,2024-10-10,Active
+PRD-00149,SKU100149,Household Multipack 6 #149,CAT-07,Northfield,Multipack 6,10.46,6.19,2023-05-22,Active
+PRD-00150,SKU100150,Household Family 12 #150,CAT-07,EverydayValue (Own Brand),Family 12,7.54,4.33,2023-10-12,Active
+PRD-00151,SKU100151,Household Multipack 4 #151,CAT-07,Solstice Foods,Multipack 4,6.53,4.48,2024-11-13,Active
+PRD-00152,SKU100152,Household Single #152,CAT-07,Solstice Foods,Single,12.79,8.94,2023-06-21,Active
+PRD-00153,SKU100153,Household Multipack 6 #153,CAT-07,Harvest Co,Multipack 6,13.93,8.85,2023-10-14,Active
+PRD-00154,SKU100154,Household Single #154,CAT-07,PureLine,Single,7.62,5.29,2025-01-26,Active
+PRD-00155,SKU100155,Pet Single #155,CAT-08,EverydayValue (Own Brand),Single,13.68,9.19,2023-04-21,Active
+PRD-00156,SKU100156,Pet Single #156,CAT-08,EverydayValue (Own Brand),Single,13.91,8.06,2024-10-28,Active
+PRD-00157,SKU100157,Pet Multipack 4 #157,CAT-08,PureLine,Multipack 4,20.83,12.61,2023-11-17,Active
+PRD-00158,SKU100158,Pet Single #158,CAT-08,Northfield,Single,11.52,7.5,2024-06-05,Active
+PRD-00159,SKU100159,Pet Family 12 #159,CAT-08,Harvest Co,Family 12,23.23,16.06,2025-01-26,Active
+PRD-00160,SKU100160,Pet Multipack 4 #160,CAT-08,EverydayValue (Own Brand),Multipack 4,16.42,10.57,2022-12-31,Active
+PRD-00161,SKU100161,Pet Bulk 24 #161,CAT-08,PureLine,Bulk 24,21.53,16.25,2024-05-08,Active
+PRD-00162,SKU100162,Pet Single #162,CAT-08,Solstice Foods,Single,12.04,7.16,2025-03-30,Active
+PRD-00163,SKU100163,Pet Single #163,CAT-08,EverydayValue (Own Brand),Single,20.71,12.65,2023-05-18,Active
+PRD-00164,SKU100164,Pet Single #164,CAT-08,BlueRidge,Single,15.55,10.1,2023-02-25,Active
+PRD-00165,SKU100165,Pet Multipack 4 #165,CAT-08,EverydayValue (Own Brand),Multipack 4,23.17,12.95,2023-01-23,Active
+PRD-00166,SKU100166,Pet Single #166,CAT-08,Northfield,Single,12.39,7.98,2026-07-04,Active
+PRD-00167,SKU100167,Pet Single #167,CAT-08,Northfield,Single,22.22,13.47,2024-10-03,Active
+PRD-00168,SKU100168,Pet Single #168,CAT-08,Solstice Foods,Single,20.5,15.55,2024-05-03,Active
+PRD-00169,SKU100169,Pet Single #169,CAT-08,Northfield,Single,21.18,13.59,2023-06-20,Active
+PRD-00170,SKU100170,Pet Family 12 #170,CAT-08,PureLine,Family 12,12.82,7.2,2023-07-08,Active
+PRD-00171,SKU100171,Pet Multipack 6 #171,CAT-08,BlueRidge,Multipack 6,15.71,11.81,2023-01-14,Active
+PRD-00172,SKU100172,Pet Multipack 4 #172,CAT-08,EverydayValue (Own Brand),Multipack 4,16.57,11.33,2022-10-25,Active
+PRD-00173,SKU100173,Pet Single #173,CAT-08,Solstice Foods,Single,20.49,15.79,2025-01-26,Active
+PRD-00174,SKU100174,Pet Bulk 24 #174,CAT-08,Solstice Foods,Bulk 24,11.02,7.1,2023-02-11,Active
+PRD-00175,SKU100175,Pet Multipack 6 #175,CAT-08,Northfield,Multipack 6,14.3,9.86,2024-12-06,Active
+PRD-00176,SKU100176,Pet Single #176,CAT-08,Solstice Foods,Single,14.45,10.82,2022-09-27,Active
+PRD-00177,SKU100177,Baby Multipack 6 #177,CAT-09,,Multipack 6,26.77,16.05,2024-05-28,Active
+PRD-00178,SKU100178,Baby Multipack 4 #178,CAT-09,Harvest Co,Multipack 4,24.41,16.41,2023-06-19,Active
+PRD-00179,SKU100179,Baby Multipack 4 #179,CAT-09,Northfield,Multipack 4,14.37,11.12,2025-01-26,Active
+PRD-00180,SKU100180,Baby Single #180,CAT-09,EverydayValue (Own Brand),Single,13.21,10.27,2023-01-08,Active
+PRD-00181,SKU100181,Baby Multipack 4 #181,CAT-09,BlueRidge,Multipack 4,20.72,14.79,2023-11-17,Active
+PRD-00182,SKU100182,Baby Single #182,CAT-09,EverydayValue (Own Brand),Single,26.05,16.3,2025-01-26,Active
+PRD-00183,SKU100183,Baby Multipack 6 #183,CAT-09,EverydayValue (Own Brand),Multipack 6,27.17,16.79,2023-09-02,Active
+PRD-00184,SKU100184,Baby Multipack 6 #184,CAT-09,EverydayValue (Own Brand),Multipack 6,23.26,16.44,2024-01-07,Active
+PRD-00185,SKU100185,Baby Single #185,CAT-09,PureLine,Single,25.84,17.46,2023-10-20,Active
+PRD-00186,SKU100186,Baby Multipack 4 #186,CAT-09,Solstice Foods,Multipack 4,24.3,13.77,2022-10-18,Active
+PRD-00187,SKU100187,Baby Single #187,CAT-09,Northfield,Single,15.64,8.94,2023-02-27,Active
+PRD-00188,SKU100188,Baby Bulk 24 #188,CAT-09,EverydayValue (Own Brand),Bulk 24,14.81,10.28,2024-01-04,Active
+PRD-00189,SKU100189,Baby Multipack 6 #189,CAT-09,Solstice Foods,Multipack 6,26.17,20.41,2024-05-24,Active
+PRD-00190,SKU100190,Baby Multipack 4 #190,CAT-09,BlueRidge,Multipack 4,22.66,16.95,2023-09-25,Active
+PRD-00191,SKU100191,Baby Bulk 24 #191,CAT-09,BlueRidge,Bulk 24,27.11,19.89,2023-09-08,Active
+PRD-00192,SKU100192,Baby Multipack 6 #192,CAT-09,Northfield,Multipack 6,17.58,11.01,2022-12-19,Active
+PRD-00193,SKU100193,Baby Single #193,CAT-09,Solstice Foods,Single,17.29,10.21,2024-11-01,Active
+PRD-00194,SKU100194,Baby Single #194,CAT-09,,Single,22.12,14.43,2023-01-29,Active
+PRD-00195,SKU100195,Baby Multipack 4 #195,CAT-09,BlueRidge,Multipack 4,14.52,8.67,2023-07-25,Active
+PRD-00196,SKU100196,Baby Single #196,CAT-09,Solstice Foods,Single,15.76,8.84,2024-12-11,Active
+PRD-00197,SKU100197,Baby Multipack 6 #197,CAT-09,PureLine,Multipack 6,23.87,13.7,2024-05-28,Discontinued
+PRD-00198,SKU100198,Baby Single #198,CAT-09,Northfield,Single,25.75,19.65,2025-09-03,Discontinued
+PRD-00199,SKU100199,General Multipack 6 #199,CAT-10,EverydayValue (Own Brand),Multipack 6,33.51,25.41,2024-10-21,Active
+PRD-00200,SKU100200,General Multipack 4 #200,CAT-10,Northfield,Multipack 4,17.34,12.49,2022-12-20,Active
+PRD-00201,SKU100201,General Multipack 6 #201,CAT-10,BlueRidge,Multipack 6,21.61,12.75,2022-09-29,Active
+PRD-00202,SKU100202,General Family 12 #202,CAT-10,Northfield,Family 12,19.09,13.21,2023-05-05,Active
+PRD-00203,SKU100203,General Single #203,CAT-10,Harvest Co,Single,15.71,10.36,2024-03-11,Active
+PRD-00204,SKU100204,General Bulk 24 #204,CAT-10,Northfield,Bulk 24,27.19,15.68,2024-08-26,Active
+PRD-00205,SKU100205,General Single #205,CAT-10,EverydayValue (Own Brand),Single,23.03,14.86,2024-11-30,Active
+PRD-00206,SKU100206,General Single #206,CAT-10,EverydayValue (Own Brand),Single,19.22,12.59,2024-02-03,Active
+PRD-00207,SKU100207,General Single #207,CAT-10,Solstice Foods,Single,22.64,12.97,2025-01-26,Discontinued
+PRD-00208,SKU100208,General Multipack 6 #208,CAT-10,EverydayValue (Own Brand),Multipack 6,26.82,20.48,2023-12-06,Active
+PRD-00209,SKU100209,General Single #209,CAT-10,BlueRidge,Single,23.26,17.3,2022-08-30,Active
+PRD-00210,SKU100210,General Single #210,CAT-10,BlueRidge,Single,24.28,13.86,2026-05-04,Active
+PRD-00211,SKU100211,General Family 12 #211,CAT-10,Solstice Foods,Family 12,23.18,14.24,2023-09-23,Active
+PRD-00212,SKU100212,General Single #212,CAT-10,EverydayValue (Own Brand),Single,18.26,12.9,2024-05-12,Active
+PRD-00213,SKU100213,General Single #213,CAT-10,Solstice Foods,Single,31.18,21.25,2025-09-17,Active
+PRD-00214,SKU100214,General Single #214,CAT-10,EverydayValue (Own Brand),Single,29.09,16.88,2025-01-26,Active
+PRD-00215,SKU100215,General Single #215,CAT-10,BlueRidge,Single,17.52,11.73,2023-07-13,Discontinued
+PRD-00216,SKU100216,General Single #216,CAT-10,EverydayValue (Own Brand),Single,19.06,11.68,2024-07-13,Active
+PRD-00217,SKU100217,General Single #217,CAT-10,Northfield,Single,14.8,8.83,2025-01-26,Active
+PRD-00218,SKU100218,General Multipack 6 #218,CAT-10,Northfield,Multipack 6,29.44,21.91,2023-03-01,Active
+PRD-00219,SKU100219,General Bulk 24 #219,CAT-10,EverydayValue (Own Brand),Bulk 24,29.55,16.89,2023-02-26,Active
+PRD-00220,SKU100220,General Single #220,CAT-10,EverydayValue (Own Brand),Single,22.5,12.6,2024-01-21,Active
+PRD-00221,SKU100004,Beverages Multipack 6 #4,CAT-01,Harvest Co,Multipack 6,6.39,3.99,2024-07-16,Active

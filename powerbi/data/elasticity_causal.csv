@@ -1,0 +1,11 @@
+category_id,category_name,n_observations,n_products,estimated_elasticity,elasticity_std_error,cannibalisation_coefficient_log,r_squared_within,true_elasticity_reference,estimation_error
+CAT-01,Beverages,1702,22,-1.634,0.071,-0.143,0.903,-1.597,-0.037
+CAT-02,Snacks & Confectionery,1654,22,-1.433,0.069,-0.12,0.898,-1.359,-0.075
+CAT-10,General Merchandise,1582,22,-1.125,0.077,-0.188,0.832,-1.188,0.063
+CAT-05,Frozen Foods,1616,22,-1.111,0.07,-0.064,0.902,-1.114,0.004
+CAT-03,Dairy & Chilled,1709,22,-1.054,0.076,-0.011,0.871,-0.932,-0.123
+CAT-04,Bakery,1658,22,-0.895,0.093,-0.007,0.883,-0.778,-0.117
+CAT-08,Pet Care,1633,22,-0.887,0.106,0.133,0.89,-0.919,0.033
+CAT-07,Household & Cleaning,1656,22,-0.789,0.076,-0.206,0.728,-0.723,-0.066
+CAT-06,Health & Beauty,1521,22,-0.69,0.078,-0.18,0.824,-0.604,-0.085
+CAT-09,Baby Care,1671,22,-0.554,0.071,-0.087,0.881,-0.51,-0.044

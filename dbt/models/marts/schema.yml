@@ -1,0 +1,14 @@
+version: 2
+
+models:
+  - name: fct_weekly_product_store
+    description: Product/store/week grain sales, revenue and margin fact.
+    columns:
+      - name: product_id
+        tests: [not_null]
+      - name: store_id
+        tests: [not_null]
+      - name: week_ending
+        tests: [not_null]
+      - name: units_sold
+        tests: [not_null]

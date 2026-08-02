@@ -1,0 +1,114 @@
+# Data-quality rule catalogue. Each rule maps to an executable check in
+# sql/silver/01_cleaned_conformed.sql (rejects rows into
+# silver_data_quality_exceptions) or in a Python module (noted below).
+# Observed counts are from the most recent dev-scale pipeline run and are
+# refreshed by re-running python -m python.pipeline.
+
+rules:
+  - id: DQ-001
+    name: non_positive_unit_price
+    dataset: transactions
+    description: unit_price_paid must be strictly positive
+    severity: high
+    action: exclude_from_silver
+    last_observed_count: 1098
+
+  - id: DQ-002
+    name: orphan_product_id
+    dataset: transactions
+    description: product_id must exist in the products dimension
+    severity: high
+    action: exclude_from_silver
+    last_observed_count: 1464
+
+  - id: DQ-003
+    name: non_positive_competitor_price
+    dataset: competitor_prices
+    description: competitor_price must be strictly positive
+    severity: medium
+    action: exclude_from_silver
+    last_observed_count: 92
+
+  - id: DQ-004
+    name: missing_unit_cost
+    dataset: costs
+    description: unit_cost must not be null
+    severity: high
+    action: exclude_from_silver
+    last_observed_count: 11
+
+  - id: DQ-005
+    name: duplicate_sku
+    dataset: products
+    description: sku must be unique; first-seen product_id wins, duplicate flagged
+    severity: medium
+    action: exclude_from_gold
+    last_observed_count: 1
+
+  - id: DQ-006
+    name: exact_duplicate_transaction
+    dataset: transactions
+    description: identical transaction_id/store/product/quantity/price/date combination
+    severity: medium
+    action: deduplicate_keep_first
+    implemented_in: sql/silver/01_cleaned_conformed.sql
+
+  - id: DQ-007
+    name: inconsistent_channel_labels
+    dataset: transactions
+    description: channel casing/spacing normalised to "In Store" / "Online"
+    severity: low
+    action: normalise
+    implemented_in: sql/silver/01_cleaned_conformed.sql
+
+  - id: DQ-008
+    name: mixed_date_formats
+    dataset: competitor_prices
+    description: observed_date arrives in both ISO and DD/MM/YYYY formats
+    severity: low
+    action: parse_both_formats
+    implemented_in: sql/silver/01_cleaned_conformed.sql
+
+  - id: DQ-009
+    name: units_reconciliation_variance
+    dataset: fact_reconciliation
+    description: |
+      units_sold computed from transactions must reconcile with the
+      independent POS-extract feed (sales_outcomes) within 5%
+    severity: high
+    action: flag_for_review
+    implemented_in: sql/gold/02_facts.sql
+
+  - id: DQ-010
+    name: margin_reconciliation_variance
+    dataset: fact_reconciliation
+    description: |
+      gross_margin_value computed from transactions+costs must reconcile
+      with the independent finance feed (margins) within 5%. Known
+      limitation: percentage variance is unstable near zero-margin weeks;
+      a materiality floor on absolute margin value is recommended before
+      this check goes into a hard-gate control.
+    severity: medium
+    action: flag_for_review
+    implemented_in: sql/gold/02_facts.sql
+
+  - id: DQ-011
+    name: missing_age_band
+    dataset: customers
+    description: age_band null, defaulted to "Unknown" rather than dropped
+    severity: low
+    action: default_value
+    implemented_in: sql/silver/01_cleaned_conformed.sql
+
+  - id: DQ-012
+    name: missing_brand
+    dataset: products
+    description: brand null, defaulted to "Unknown Brand" rather than dropped
+    severity: low
+    action: default_value
+    implemented_in: sql/silver/01_cleaned_conformed.sql
+
+thresholds:
+  max_null_rate_critical_fields: 0.02
+  duplicate_transaction_tolerance: 0.0015
+  reconciliation_variance_tolerance_pct: 0.05

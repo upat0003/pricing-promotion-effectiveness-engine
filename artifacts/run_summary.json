@@ -1,0 +1,126 @@
+{
+  "started_at": "2026-08-02T06:11:46.960387+00:00",
+  "dev_mode": true,
+  "data_generation": {
+    "categories.csv": 10,
+    "products.csv": 221,
+    "stores.csv": 18,
+    "customers.csv": 6000,
+    "costs.csv": 1005,
+    "prices.csv": 1238,
+    "promotions.csv": 468,
+    "markdowns.csv": 156,
+    "competitor_prices.csv": 20748,
+    "inventory.csv": 310284,
+    "transactions.csv": 366093,
+    "campaign_exposure.csv": 103777,
+    "coupons.csv": 28605,
+    "sales_outcomes.csv": 165391,
+    "margins.csv": 165391,
+    "history_start": "2025-01-26",
+    "history_end": "2026-07-26"
+  },
+  "warehouse": {
+    "dim_product": 220,
+    "dim_store": 18,
+    "dim_customer": 6000,
+    "dim_promotion": 468,
+    "dim_date": 546,
+    "fact_transactions": 363099,
+    "fact_weekly_product_store": 164495,
+    "fact_reconciliation": 164495,
+    "silver_data_quality_exceptions": 2666
+  },
+  "promotion_performance": {
+    "n_promotions_evaluated": 400,
+    "pct_ineffective": 0.8525,
+    "mean_promotion_roi_capped": 0.489,
+    "total_incremental_margin": 11670.09,
+    "total_promotion_cost": 41062.43
+  },
+  "cannibalization": {
+    "n_pairs_evaluated": 8359,
+    "mean_cannibalisation_rate": -0.0213
+  },
+  "elasticity_baseline_model": {
+    "mean_r_squared": 0.0132,
+    "mean_abs_error_vs_truth": 0.9037,
+    "categories_wrong_sign": 5
+  },
+  "elasticity_causal_model": {
+    "mean_within_r_squared": 0.8612,
+    "mean_abs_error_vs_truth": 0.0647,
+    "categories_wrong_sign": 0
+  },
+  "uplift_model": {
+    "n_train": 77832,
+    "n_test": 25945,
+    "auc_treatment_arm": 0.5593,
+    "qini_score": 0.00559,
+    "overall_ate": 0.0933,
+    "segment_results": [
+      {
+        "loyalty_tier": "Bronze",
+        "observed_uplift": 0.0607,
+        "true_uplift_reference": 0.05
+      },
+      {
+        "loyalty_tier": "Gold",
+        "observed_uplift": 0.1729,
+        "true_uplift_reference": 0.16
+      },
+      {
+        "loyalty_tier": "Silver",
+        "observed_uplift": 0.1094,
+        "true_uplift_reference": 0.1
+      }
+    ],
+    "top_decile_uplift": 0.1592
+  },
+  "margin_optimisation": {
+    "categories": 10,
+    "mean_margin_maximising_discount_pct": 0.0
+  },
+  "recommendations": {
+    "n_products": 178,
+    "high_priority": 100,
+    "medium_priority": 49,
+    "low_priority": 29
+  },
+  "guardrail_monitoring": {
+    "total_breaches": 221,
+    "high_severity": 0
+  },
+  "drift_monitoring": [
+    {
+      "feature": "avg_selling_price",
+      "psi": 0.0199,
+      "severity": "stable",
+      "reference_window_weeks": 39,
+      "current_window_weeks": 40
+    },
+    {
+      "feature": "discount_incidence",
+      "psi": null,
+      "severity": "stable",
+      "reference_window_weeks": 39,
+      "current_window_weeks": 40
+    },
+    {
+      "feature": "units_per_transaction",
+      "psi": 0.0,
+      "severity": "stable",
+      "reference_window_weeks": 39,
+      "current_window_weeks": 40
+    }
+  ],
+  "governance": {
+    "decisions_logged": 178,
+    "auto_approved": 29,
+    "overridden": 24,
+    "experiments_registered": 42,
+    "experiments_significant": 42
+  },
+  "finished_at": "2026-08-02T06:15:43.846936+00:00",
+  "duration_seconds": 236.9
+}

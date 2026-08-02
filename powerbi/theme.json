@@ -1,0 +1,65 @@
+{
+  "name": "Pricing & Promotion Effectiveness - Plum/Magenta/Lime",
+  "dataColors": [
+    "#8C2D6B",
+    "#D6368C",
+    "#8FBF1E",
+    "#C98A1C",
+    "#C43A5B",
+    "#5C6B7A",
+    "#B073A0",
+    "#E8A9C9"
+  ],
+  "background": "#F7F3F5",
+  "foreground": "#241B29",
+  "tableAccent": "#8C2D6B",
+  "good": "#3F7D1D",
+  "neutral": "#C98A1C",
+  "bad": "#B0294F",
+  "maximum": "#8C2D6B",
+  "center": "#D6368C",
+  "minimum": "#F1E4EE",
+  "null": "#C9C2C7",
+  "textClasses": {
+    "callout": { "fontSize": 27, "color": "#241B29" },
+    "title": { "fontSize": 18, "color": "#241B29", "fontFace": "Segoe UI Semibold" },
+    "header": { "fontSize": 14, "color": "#6E6072" },
+    "label": { "fontSize": 11, "color": "#6E6072" }
+  },
+  "visualStyles": {
+    "page": {
+      "*": {
+        "background": [{ "color": { "solid": { "color": "#F7F3F5" } } }],
+        "outspace": [{ "color": { "solid": { "color": "#F7F3F5" } } }]
+      }
+    },
+    "*": {
+      "*": {
+        "card": [{ "background": { "solid": { "color": "#FFFFFF" } }, "outline": "#E4DCE3", "borderRadius": 12 }],
+        "border": [{ "show": true, "color": { "solid": { "color": "#E4DCE3" } } }]
+      }
+    }
+  },
+  "navPane": {
+    "background": "#221A26",
+    "foreground": "#FFFFFF",
+    "selectedBackground": "#3A2A3B",
+    "unselectedForeground": "#C9B8C6"
+  },
+  "tooltip": {
+    "background": "#201823",
+    "foreground": "#F7F3F5",
+    "accentLabel": "#D8B7CC"
+  },
+  "filterChip": {
+    "background": "#F1E4EE",
+    "border": "#D9BFD3",
+    "foreground": "#221A26"
+  },
+  "statusColors": {
+    "positive": "#3F7D1D",
+    "warning": "#C98A1C",
+    "critical": "#B0294F",
+    "info": "#7A2A5C"
+  }
+}

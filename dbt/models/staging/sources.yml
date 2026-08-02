@@ -1,0 +1,12 @@
+version: 2
+
+sources:
+  - name: raw
+    description: Synthetic source-system extracts landed under data/raw.
+    tables:
+      - name: transactions
+      - name: products
+      - name: promotions
+      - name: prices
+      - name: costs
+      - name: campaign_exposure

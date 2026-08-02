@@ -1,0 +1,301 @@
+promotion_id,product_id,category_id,promotion_name,promo_type,start_date,end_date,discount_depth_pct,funding_source,approval_status,requested_by,approved_by,is_targeted_campaign
+PROMO-00001,PRD-00076,CAT-04,Price Cut - Bakery Multipack 4 #76,Price Cut,2026-01-07,2026-01-21,0.3,Co-Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00002,PRD-00183,CAT-09,Bundle - Baby Multipack 6 #183,Bundle,2026-05-20,2026-05-27,0.3,Vendor Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00003,PRD-00009,CAT-01,Bundle - Beverages Multipack 6 #9,Bundle,2026-02-19,2026-03-05,0.35,Self Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00004,PRD-00174,CAT-08,Bundle - Pet Bulk 24 #174,Bundle,2026-05-11,2026-05-18,0.1,Vendor Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00005,PRD-00028,CAT-02,Loyalty Exclusive - Snacks Single #28,Loyalty Exclusive,2026-04-08,2026-04-15,0.1,Self Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00006,PRD-00217,CAT-10,Loyalty Exclusive - General Single #217,Loyalty Exclusive,2025-12-20,2025-12-27,0.15,Self Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00007,PRD-00202,CAT-10,Multibuy - General Family 12 #202,Multibuy,2025-10-15,2025-10-22,0.2,Self Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00008,PRD-00058,CAT-03,Multibuy - Dairy Multipack 6 #58,Multibuy,2025-01-31,2025-02-07,0.15,Self Funded,Pending,Category Buyer,,False
+PROMO-00009,PRD-00011,CAT-01,Price Cut - Beverages Family 12 #11,Price Cut,2026-02-18,2026-02-25,0.1,Self Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00010,PRD-00052,CAT-03,Multibuy - Dairy Single #52,Multibuy,2025-08-22,2025-09-05,0.1,Vendor Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00011,PRD-00055,CAT-03,Price Cut - Dairy Single #55,Price Cut,2025-04-05,2025-04-12,0.25,Vendor Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00012,PRD-00137,CAT-07,Price Cut - Household Multipack 4 #137,Price Cut,2026-02-25,2026-03-04,0.35,Vendor Funded,Rejected,Category Buyer,,False
+PROMO-00013,PRD-00107,CAT-05,Price Cut - Frozen Multipack 6 #107,Price Cut,2025-07-05,2025-07-12,0.1,Self Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00014,PRD-00080,CAT-04,BOGO - Bakery Bulk 24 #80,BOGO,2025-10-04,2025-10-18,0.1,Vendor Funded,Approved,Category Buyer,Pricing Governance Board,True
+PROMO-00015,PRD-00139,CAT-07,BOGO - Household Multipack 4 #139,BOGO,2025-06-06,2025-06-13,0.3,Vendor Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00016,PRD-00065,CAT-03,Bundle - Dairy Single #65,Bundle,2025-11-17,2025-11-24,0.4,Self Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00017,PRD-00052,CAT-03,Multibuy - Dairy Single #52,Multibuy,2026-01-31,2026-02-07,0.3,Vendor Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00018,PRD-00017,CAT-01,Price Cut - Beverages Single #17,Price Cut,2026-01-21,2026-02-04,0.15,Vendor Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00019,PRD-00164,CAT-08,Bundle - Pet Single #164,Bundle,2025-05-04,2025-05-18,0.15,Vendor Funded,Pending,Category Buyer,,False
+PROMO-00020,PRD-00194,CAT-09,Price Cut - Baby Single #194,Price Cut,2026-05-22,2026-06-05,0.3,Self Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00021,PRD-00167,CAT-08,Multibuy - Pet Single #167,Multibuy,2026-07-03,2026-07-24,0.1,Self Funded,Rejected,Category Buyer,,False
+PROMO-00022,PRD-00096,CAT-05,Multibuy - Frozen Family 12 #96,Multibuy,2025-10-13,2025-10-20,0.2,Self Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00023,PRD-00088,CAT-04,BOGO - Bakery Multipack 6 #88,BOGO,2025-03-20,2025-04-03,0.1,Self Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00024,PRD-00098,CAT-05,Price Cut - Frozen Multipack 4 #98,Price Cut,2025-04-13,2025-04-27,0.1,Vendor Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00025,PRD-00219,CAT-10,Multibuy - General Bulk 24 #219,Multibuy,2026-06-01,2026-06-08,0.3,Self Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00026,PRD-00073,CAT-04,Price Cut - Bakery Multipack 6 #73,Price Cut,2025-08-29,2025-09-12,0.3,Self Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00027,PRD-00132,CAT-06,Multibuy - Health Multipack 4 #132,Multibuy,2025-02-21,2025-02-28,0.15,Self Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00028,PRD-00011,CAT-01,Price Cut - Beverages Family 12 #11,Price Cut,2026-06-24,2026-07-01,0.2,Vendor Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00029,PRD-00008,CAT-01,Bundle - Beverages Single #8,Bundle,2025-07-11,2025-08-01,0.1,Vendor Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00030,PRD-00159,CAT-08,BOGO - Pet Family 12 #159,BOGO,2026-05-05,2026-05-12,0.2,Vendor Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00031,PRD-00199,CAT-10,BOGO - General Multipack 6 #199,BOGO,2025-12-31,2026-01-21,0.25,Vendor Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00032,PRD-00185,CAT-09,Bundle - Baby Single #185,Bundle,2026-05-04,2026-05-18,0.25,Vendor Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00033,PRD-00147,CAT-07,Multibuy - Household Single #147,Multibuy,2025-12-31,2026-01-07,0.1,Self Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00034,PRD-00055,CAT-03,Price Cut - Dairy Single #55,Price Cut,2025-06-12,2025-06-19,0.2,Vendor Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00035,PRD-00043,CAT-02,Price Cut - Snacks Single #43,Price Cut,2025-05-04,2025-05-11,0.3,Self Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00036,PRD-00004,CAT-01,BOGO - Beverages Multipack 6 #4,BOGO,2025-01-28,2025-02-18,0.2,Co-Funded,Pending,Category Buyer,,False
+PROMO-00037,PRD-00132,CAT-06,BOGO - Health Multipack 4 #132,BOGO,2025-11-13,2025-11-20,0.2,Self Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00038,PRD-00102,CAT-05,Price Cut - Frozen Bulk 24 #102,Price Cut,2025-12-11,2025-12-18,0.2,Vendor Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00039,PRD-00121,CAT-06,Multibuy - Health Single #121,Multibuy,2025-05-07,2025-05-21,0.2,Self Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00040,PRD-00142,CAT-07,BOGO - Household Single #142,BOGO,2025-03-30,2025-04-13,0.2,Self Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00041,PRD-00065,CAT-03,BOGO - Dairy Single #65,BOGO,2025-09-01,2025-09-08,0.1,Self Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00042,PRD-00075,CAT-04,Price Cut - Bakery Single #75,Price Cut,2025-03-29,2025-04-12,0.15,Self Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00043,PRD-00181,CAT-09,Price Cut - Baby Multipack 4 #181,Price Cut,2026-04-12,2026-04-19,0.2,Vendor Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00044,PRD-00033,CAT-02,Multibuy - Snacks Bulk 24 #33,Multibuy,2026-02-06,2026-02-13,0.2,Vendor Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00045,PRD-00078,CAT-04,Multibuy - Bakery Family 12 #78,Multibuy,2026-03-30,2026-04-13,0.15,Self Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00046,PRD-00003,CAT-01,Price Cut - Beverages Multipack 6 #3,Price Cut,2025-05-09,2025-05-16,0.35,Self Funded,Rejected,Category Buyer,,False
+PROMO-00047,PRD-00173,CAT-08,Price Cut - Pet Single #173,Price Cut,2025-05-05,2025-05-26,0.1,Vendor Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00048,PRD-00116,CAT-06,BOGO - Health Single #116,BOGO,2026-02-13,2026-02-20,0.2,Self Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00049,PRD-00187,CAT-09,Bundle - Baby Single #187,Bundle,2026-03-31,2026-04-07,0.2,Vendor Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00050,PRD-00156,CAT-08,Multibuy - Pet Single #156,Multibuy,2025-08-06,2025-08-27,0.3,Self Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00051,PRD-00054,CAT-03,BOGO - Dairy Single #54,BOGO,2025-03-22,2025-04-05,0.2,Vendor Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00052,PRD-00190,CAT-09,Multibuy - Baby Multipack 4 #190,Multibuy,2025-07-02,2025-07-23,0.25,Vendor Funded,Rejected,Category Buyer,,True
+PROMO-00053,PRD-00154,CAT-07,Loyalty Exclusive - Household Single #154,Loyalty Exclusive,2025-03-24,2025-03-31,0.2,Vendor Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00054,PRD-00186,CAT-09,Multibuy - Baby Multipack 4 #186,Multibuy,2026-06-11,2026-06-25,0.25,Vendor Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00055,PRD-00204,CAT-10,Multibuy - General Bulk 24 #204,Multibuy,2025-04-03,2025-04-17,0.2,Self Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00056,PRD-00043,CAT-02,Price Cut - Snacks Single #43,Price Cut,2025-09-12,2025-09-19,0.15,Self Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00057,PRD-00112,CAT-06,BOGO - Health Single #112,BOGO,2026-06-01,2026-06-08,0.1,Self Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00058,PRD-00147,CAT-07,Price Cut - Household Single #147,Price Cut,2026-02-22,2026-03-08,0.15,Co-Funded,Rejected,Category Buyer,,False
+PROMO-00059,PRD-00125,CAT-06,Price Cut - Health Single #125,Price Cut,2025-05-04,2025-05-11,0.25,Co-Funded,Rejected,Category Buyer,,False
+PROMO-00060,PRD-00153,CAT-07,Multibuy - Household Multipack 6 #153,Multibuy,2025-04-15,2025-04-22,0.15,Self Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00061,PRD-00045,CAT-03,Multibuy - Dairy Multipack 6 #45,Multibuy,2025-05-02,2025-05-09,0.2,Vendor Funded,Pending,Category Buyer,,True
+PROMO-00062,PRD-00160,CAT-08,Price Cut - Pet Multipack 4 #160,Price Cut,2026-03-24,2026-03-31,0.25,Self Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00063,PRD-00128,CAT-06,BOGO - Health Multipack 4 #128,BOGO,2025-04-23,2025-04-30,0.2,Vendor Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00064,PRD-00147,CAT-07,Price Cut - Household Single #147,Price Cut,2026-02-07,2026-02-14,0.1,Co-Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00065,PRD-00059,CAT-03,Loyalty Exclusive - Dairy Multipack 4 #59,Loyalty Exclusive,2026-03-20,2026-04-03,0.15,Self Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00066,PRD-00181,CAT-09,Bundle - Baby Multipack 4 #181,Bundle,2025-06-10,2025-06-24,0.4,Self Funded,Approved,Category Buyer,Pricing Governance Board,True
+PROMO-00067,PRD-00018,CAT-01,Multibuy - Beverages Single #18,Multibuy,2025-08-20,2025-08-27,0.15,Co-Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00068,PRD-00020,CAT-01,BOGO - Beverages Family 12 #20,BOGO,2026-02-16,2026-02-23,0.25,Vendor Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00069,PRD-00142,CAT-07,Price Cut - Household Single #142,Price Cut,2025-06-19,2025-07-03,0.3,Vendor Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00070,PRD-00141,CAT-07,Multibuy - Household Multipack 4 #141,Multibuy,2025-08-23,2025-08-30,0.3,Self Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00071,PRD-00151,CAT-07,Price Cut - Household Multipack 4 #151,Price Cut,2025-07-10,2025-07-24,0.25,Self Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00072,PRD-00055,CAT-03,Loyalty Exclusive - Dairy Single #55,Loyalty Exclusive,2025-04-22,2025-04-29,0.2,Self Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00073,PRD-00092,CAT-05,Multibuy - Frozen Multipack 4 #92,Multibuy,2026-04-09,2026-04-16,0.4,Co-Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00074,PRD-00022,CAT-01,Multibuy - Beverages Multipack 6 #22,Multibuy,2026-06-07,2026-06-14,0.15,Vendor Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00075,PRD-00142,CAT-07,Multibuy - Household Single #142,Multibuy,2025-10-27,2025-11-10,0.15,Co-Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00076,PRD-00085,CAT-04,Multibuy - Bakery Multipack 6 #85,Multibuy,2025-03-01,2025-03-15,0.4,Vendor Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00077,PRD-00119,CAT-06,Price Cut - Health Single #119,Price Cut,2025-05-01,2025-05-15,0.35,Self Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00078,PRD-00047,CAT-03,Multibuy - Dairy Multipack 6 #47,Multibuy,2025-09-09,2025-09-16,0.2,Self Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00079,PRD-00219,CAT-10,Multibuy - General Bulk 24 #219,Multibuy,2025-05-01,2025-05-08,0.2,Self Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00080,PRD-00067,CAT-04,Multibuy - Bakery Family 12 #67,Multibuy,2026-03-12,2026-03-19,0.2,Self Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00081,PRD-00174,CAT-08,BOGO - Pet Bulk 24 #174,BOGO,2025-02-17,2025-02-24,0.1,Self Funded,Rejected,Category Buyer,,False
+PROMO-00082,PRD-00050,CAT-03,Multibuy - Dairy Single #50,Multibuy,2025-08-13,2025-08-20,0.15,Self Funded,Pending,Category Buyer,,False
+PROMO-00083,PRD-00038,CAT-02,Price Cut - Snacks Single #38,Price Cut,2025-08-07,2025-08-14,0.25,Vendor Funded,Approved,Category Buyer,Pricing Governance Board,True
+PROMO-00084,PRD-00165,CAT-08,Bundle - Pet Multipack 4 #165,Bundle,2025-11-01,2025-11-08,0.4,Vendor Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00085,PRD-00121,CAT-06,Price Cut - Health Single #121,Price Cut,2026-01-12,2026-01-19,0.2,Self Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00086,PRD-00193,CAT-09,Price Cut - Baby Single #193,Price Cut,2025-10-31,2025-11-14,0.15,Self Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00087,PRD-00211,CAT-10,Multibuy - General Family 12 #211,Multibuy,2026-05-06,2026-05-13,0.1,Self Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00088,PRD-00108,CAT-05,Price Cut - Frozen Single #108,Price Cut,2025-02-27,2025-03-06,0.15,Self Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00089,PRD-00043,CAT-02,Bundle - Snacks Single #43,Bundle,2025-08-03,2025-08-24,0.1,Self Funded,Rejected,Category Buyer,,False
+PROMO-00090,PRD-00062,CAT-03,Price Cut - Dairy Multipack 6 #62,Price Cut,2025-02-26,2025-03-19,0.2,Self Funded,Pending,Category Buyer,,True
+PROMO-00091,PRD-00037,CAT-02,Bundle - Snacks Multipack 4 #37,Bundle,2025-11-21,2025-12-12,0.2,Self Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00092,PRD-00030,CAT-02,Price Cut - Snacks Single #30,Price Cut,2025-10-28,2025-11-04,0.15,Self Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00093,PRD-00100,CAT-05,Bundle - Frozen Multipack 4 #100,Bundle,2026-02-12,2026-03-05,0.25,Co-Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00094,PRD-00005,CAT-01,BOGO - Beverages Multipack 4 #5,BOGO,2026-03-02,2026-03-09,0.25,Vendor Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00095,PRD-00127,CAT-06,Multibuy - Health Single #127,Multibuy,2026-05-03,2026-05-24,0.15,Self Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00096,PRD-00006,CAT-01,Price Cut - Beverages Single #6,Price Cut,2025-02-15,2025-03-08,0.2,Self Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00097,PRD-00146,CAT-07,Price Cut - Household Multipack 4 #146,Price Cut,2026-01-26,2026-02-02,0.2,Vendor Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00098,PRD-00085,CAT-04,BOGO - Bakery Multipack 6 #85,BOGO,2025-08-10,2025-08-24,0.1,Vendor Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00099,PRD-00078,CAT-04,Price Cut - Bakery Family 12 #78,Price Cut,2025-08-01,2025-08-08,0.3,Co-Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00100,PRD-00003,CAT-01,Price Cut - Beverages Multipack 6 #3,Price Cut,2025-06-08,2025-06-22,0.25,Self Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00101,PRD-00125,CAT-06,Bundle - Health Single #125,Bundle,2025-07-13,2025-07-20,0.1,Co-Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00102,PRD-00076,CAT-04,Multibuy - Bakery Multipack 4 #76,Multibuy,2025-05-01,2025-05-22,0.25,Self Funded,Approved,Category Buyer,Pricing Governance Board,True
+PROMO-00103,PRD-00216,CAT-10,Price Cut - General Single #216,Price Cut,2025-11-28,2025-12-12,0.1,Self Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00104,PRD-00086,CAT-04,Price Cut - Bakery Multipack 4 #86,Price Cut,2026-02-01,2026-02-15,0.2,Vendor Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00105,PRD-00204,CAT-10,BOGO - General Bulk 24 #204,BOGO,2025-09-05,2025-09-26,0.1,Vendor Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00106,PRD-00032,CAT-02,Multibuy - Snacks Single #32,Multibuy,2025-11-15,2025-11-22,0.15,Vendor Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00107,PRD-00123,CAT-06,Multibuy - Health Single #123,Multibuy,2025-02-03,2025-02-10,0.15,Vendor Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00108,PRD-00019,CAT-01,Multibuy - Beverages Family 12 #19,Multibuy,2025-11-30,2025-12-07,0.15,Vendor Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00109,PRD-00143,CAT-07,BOGO - Household Bulk 24 #143,BOGO,2025-09-23,2025-09-30,0.25,Self Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00110,PRD-00039,CAT-02,Bundle - Snacks Single #39,Bundle,2026-05-02,2026-05-23,0.1,Vendor Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00111,PRD-00168,CAT-08,BOGO - Pet Single #168,BOGO,2025-07-01,2025-07-08,0.1,Self Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00112,PRD-00098,CAT-05,BOGO - Frozen Multipack 4 #98,BOGO,2025-10-26,2025-11-02,0.2,Co-Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00113,PRD-00143,CAT-07,BOGO - Household Bulk 24 #143,BOGO,2025-12-27,2026-01-10,0.25,Vendor Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00114,PRD-00137,CAT-07,Price Cut - Household Multipack 4 #137,Price Cut,2025-04-21,2025-04-28,0.4,Vendor Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00115,PRD-00113,CAT-06,Bundle - Health Single #113,Bundle,2026-05-16,2026-05-30,0.15,Self Funded,Pending,Category Buyer,,True
+PROMO-00116,PRD-00221,CAT-01,Bundle - Beverages Multipack 6 #4,Bundle,2025-12-03,2025-12-17,0.25,Self Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00117,PRD-00073,CAT-04,Loyalty Exclusive - Bakery Multipack 6 #73,Loyalty Exclusive,2025-08-10,2025-08-17,0.25,Self Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00118,PRD-00181,CAT-09,Bundle - Baby Multipack 4 #181,Bundle,2026-01-28,2026-02-04,0.2,Self Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00119,PRD-00215,CAT-10,Price Cut - General Single #215,Price Cut,2026-01-28,2026-02-04,0.1,Vendor Funded,Approved,Category Buyer,Pricing Governance Board,True
+PROMO-00120,PRD-00194,CAT-09,Bundle - Baby Single #194,Bundle,2026-01-02,2026-01-09,0.3,Vendor Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00121,PRD-00091,CAT-05,BOGO - Frozen Single #91,BOGO,2026-02-27,2026-03-06,0.15,Self Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00122,PRD-00124,CAT-06,BOGO - Health Single #124,BOGO,2025-09-11,2025-09-18,0.3,Self Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00123,PRD-00020,CAT-01,BOGO - Beverages Family 12 #20,BOGO,2025-09-08,2025-09-22,0.15,Vendor Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00124,PRD-00218,CAT-10,Bundle - General Multipack 6 #218,Bundle,2025-09-01,2025-09-15,0.1,Vendor Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00125,PRD-00180,CAT-09,Price Cut - Baby Single #180,Price Cut,2025-08-10,2025-08-17,0.15,Self Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00126,PRD-00059,CAT-03,BOGO - Dairy Multipack 4 #59,BOGO,2025-05-05,2025-05-19,0.1,Co-Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00127,PRD-00004,CAT-01,Bundle - Beverages Multipack 6 #4,Bundle,2026-04-14,2026-05-05,0.3,Self Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00128,PRD-00112,CAT-06,Price Cut - Health Single #112,Price Cut,2025-12-24,2026-01-14,0.25,Vendor Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00129,PRD-00221,CAT-01,Price Cut - Beverages Multipack 6 #4,Price Cut,2026-01-03,2026-01-10,0.15,Vendor Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00130,PRD-00127,CAT-06,BOGO - Health Single #127,BOGO,2025-03-08,2025-03-15,0.1,Vendor Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00131,PRD-00071,CAT-04,Price Cut - Bakery Family 12 #71,Price Cut,2026-01-17,2026-01-24,0.15,Vendor Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00132,PRD-00027,CAT-02,Multibuy - Snacks Multipack 4 #27,Multibuy,2026-05-17,2026-05-24,0.35,Self Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00133,PRD-00047,CAT-03,Price Cut - Dairy Multipack 6 #47,Price Cut,2026-06-12,2026-06-19,0.15,Vendor Funded,Approved,Category Buyer,Pricing Governance Board,True
+PROMO-00134,PRD-00178,CAT-09,BOGO - Baby Multipack 4 #178,BOGO,2026-02-02,2026-02-09,0.3,Self Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00135,PRD-00082,CAT-04,Price Cut - Bakery Single #82,Price Cut,2025-01-31,2025-02-07,0.15,Vendor Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00136,PRD-00099,CAT-05,Price Cut - Frozen Multipack 4 #99,Price Cut,2025-08-10,2025-08-24,0.25,Vendor Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00137,PRD-00209,CAT-10,Bundle - General Single #209,Bundle,2025-09-04,2025-09-18,0.1,Vendor Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00138,PRD-00012,CAT-01,Price Cut - Beverages Multipack 4 #12,Price Cut,2026-04-22,2026-05-06,0.2,Self Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00139,PRD-00035,CAT-02,Multibuy - Snacks Single #35,Multibuy,2025-05-02,2025-05-09,0.25,Co-Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00140,PRD-00117,CAT-06,Price Cut - Health Single #117,Price Cut,2026-04-28,2026-05-12,0.1,Self Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00141,PRD-00134,CAT-07,Loyalty Exclusive - Household Multipack 4 #134,Loyalty Exclusive,2025-07-04,2025-07-25,0.15,Self Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00142,PRD-00149,CAT-07,BOGO - Household Multipack 6 #149,BOGO,2025-04-01,2025-04-08,0.4,Self Funded,Approved,Category Buyer,Pricing Governance Board,True
+PROMO-00143,PRD-00082,CAT-04,Price Cut - Bakery Single #82,Price Cut,2026-03-13,2026-03-20,0.15,Self Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00144,PRD-00176,CAT-08,Multibuy - Pet Single #176,Multibuy,2026-06-14,2026-06-28,0.35,Co-Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00145,PRD-00188,CAT-09,BOGO - Baby Bulk 24 #188,BOGO,2026-05-27,2026-06-03,0.3,Self Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00146,PRD-00097,CAT-05,Loyalty Exclusive - Frozen Family 12 #97,Loyalty Exclusive,2025-03-13,2025-03-20,0.15,Vendor Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00147,PRD-00056,CAT-03,Price Cut - Dairy Multipack 4 #56,Price Cut,2026-04-14,2026-05-05,0.35,Self Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00148,PRD-00166,CAT-08,Multibuy - Pet Single #166,Multibuy,2026-02-16,2026-03-02,0.15,Self Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00149,PRD-00184,CAT-09,Multibuy - Baby Multipack 6 #184,Multibuy,2025-07-23,2025-07-30,0.15,Co-Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00150,PRD-00154,CAT-07,Multibuy - Household Single #154,Multibuy,2025-08-19,2025-09-02,0.4,Co-Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00151,PRD-00105,CAT-05,BOGO - Frozen Single #105,BOGO,2025-03-09,2025-03-16,0.15,Vendor Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00152,PRD-00064,CAT-03,Price Cut - Dairy Single #64,Price Cut,2025-09-18,2025-09-25,0.25,Self Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00153,PRD-00198,CAT-09,Bundle - Baby Single #198,Bundle,2026-01-12,2026-01-19,0.2,Vendor Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00154,PRD-00012,CAT-01,BOGO - Beverages Multipack 4 #12,BOGO,2026-05-14,2026-05-28,0.15,Self Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00155,PRD-00159,CAT-08,Multibuy - Pet Family 12 #159,Multibuy,2025-02-18,2025-03-04,0.15,Co-Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00156,PRD-00140,CAT-07,Price Cut - Household Single #140,Price Cut,2025-12-05,2025-12-19,0.15,Vendor Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00157,PRD-00016,CAT-01,Price Cut - Beverages Multipack 6 #16,Price Cut,2026-01-07,2026-01-28,0.1,Co-Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00158,PRD-00186,CAT-09,Bundle - Baby Multipack 4 #186,Bundle,2025-04-11,2025-04-25,0.25,Self Funded,Rejected,Category Buyer,,False
+PROMO-00159,PRD-00040,CAT-02,Price Cut - Snacks Single #40,Price Cut,2026-04-08,2026-04-15,0.25,Self Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00160,PRD-00058,CAT-03,Price Cut - Dairy Multipack 6 #58,Price Cut,2026-03-26,2026-04-02,0.2,Co-Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00161,PRD-00145,CAT-07,Multibuy - Household Multipack 4 #145,Multibuy,2025-04-26,2025-05-10,0.3,Self Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00162,PRD-00013,CAT-01,BOGO - Beverages Multipack 4 #13,BOGO,2025-02-21,2025-03-07,0.2,Vendor Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00163,PRD-00183,CAT-09,Price Cut - Baby Multipack 6 #183,Price Cut,2026-04-24,2026-05-15,0.25,Vendor Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00164,PRD-00176,CAT-08,Price Cut - Pet Single #176,Price Cut,2025-07-20,2025-07-27,0.15,Self Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00165,PRD-00111,CAT-06,BOGO - Health Multipack 6 #111,BOGO,2025-08-13,2025-08-20,0.15,Self Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00166,PRD-00158,CAT-08,Price Cut - Pet Single #158,Price Cut,2025-05-13,2025-05-27,0.25,Self Funded,Pending,Category Buyer,,False
+PROMO-00167,PRD-00100,CAT-05,Price Cut - Frozen Multipack 4 #100,Price Cut,2025-11-19,2025-11-26,0.35,Self Funded,Pending,Category Buyer,,False
+PROMO-00168,PRD-00128,CAT-06,Bundle - Health Multipack 4 #128,Bundle,2026-01-17,2026-01-24,0.1,Co-Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00169,PRD-00070,CAT-04,Price Cut - Bakery Multipack 4 #70,Price Cut,2025-12-02,2025-12-23,0.25,Vendor Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00170,PRD-00207,CAT-10,Loyalty Exclusive - General Single #207,Loyalty Exclusive,2025-10-28,2025-11-04,0.4,Self Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00171,PRD-00174,CAT-08,Price Cut - Pet Bulk 24 #174,Price Cut,2025-06-11,2025-06-18,0.3,Self Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00172,PRD-00129,CAT-06,Loyalty Exclusive - Health Bulk 24 #129,Loyalty Exclusive,2026-03-08,2026-03-15,0.25,Self Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00173,PRD-00032,CAT-02,Bundle - Snacks Single #32,Bundle,2025-09-04,2025-09-11,0.15,Vendor Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00174,PRD-00114,CAT-06,Price Cut - Health Single #114,Price Cut,2025-05-27,2025-06-10,0.2,Vendor Funded,Rejected,Category Buyer,,True
+PROMO-00175,PRD-00149,CAT-07,Bundle - Household Multipack 6 #149,Bundle,2025-02-01,2025-02-08,0.15,Vendor Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00176,PRD-00214,CAT-10,Multibuy - General Single #214,Multibuy,2026-03-15,2026-03-29,0.2,Vendor Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00177,PRD-00125,CAT-06,Bundle - Health Single #125,Bundle,2026-02-05,2026-02-19,0.3,Co-Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00178,PRD-00144,CAT-07,Price Cut - Household Bulk 24 #144,Price Cut,2025-12-09,2025-12-23,0.3,Self Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00179,PRD-00016,CAT-01,Multibuy - Beverages Multipack 6 #16,Multibuy,2025-10-31,2025-11-07,0.15,Self Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00180,PRD-00155,CAT-08,Price Cut - Pet Single #155,Price Cut,2025-12-26,2026-01-02,0.1,Self Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00181,PRD-00005,CAT-01,Loyalty Exclusive - Beverages Multipack 4 #5,Loyalty Exclusive,2025-02-24,2025-03-03,0.35,Vendor Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00182,PRD-00214,CAT-10,BOGO - General Single #214,BOGO,2025-02-06,2025-02-13,0.15,Co-Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00183,PRD-00021,CAT-01,BOGO - Beverages Multipack 6 #21,BOGO,2026-06-19,2026-07-10,0.2,Vendor Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00184,PRD-00189,CAT-09,Multibuy - Baby Multipack 6 #189,Multibuy,2025-01-31,2025-02-07,0.2,Self Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00185,PRD-00108,CAT-05,Loyalty Exclusive - Frozen Single #108,Loyalty Exclusive,2026-04-03,2026-04-10,0.3,Self Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00186,PRD-00021,CAT-01,Price Cut - Beverages Multipack 6 #21,Price Cut,2025-01-31,2025-02-14,0.3,Vendor Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00187,PRD-00206,CAT-10,Multibuy - General Single #206,Multibuy,2025-11-06,2025-11-13,0.35,Self Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00188,PRD-00023,CAT-02,Multibuy - Snacks Single #23,Multibuy,2025-05-01,2025-05-22,0.1,Self Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00189,PRD-00061,CAT-03,Bundle - Dairy Single #61,Bundle,2025-09-13,2025-09-27,0.1,Self Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00190,PRD-00011,CAT-01,Bundle - Beverages Family 12 #11,Bundle,2026-02-23,2026-03-09,0.15,Co-Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00191,PRD-00111,CAT-06,Multibuy - Health Multipack 6 #111,Multibuy,2026-03-17,2026-03-31,0.4,Co-Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00192,PRD-00035,CAT-02,Loyalty Exclusive - Snacks Single #35,Loyalty Exclusive,2025-07-15,2025-07-29,0.15,Vendor Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00193,PRD-00048,CAT-03,Price Cut - Dairy Bulk 24 #48,Price Cut,2025-02-27,2025-03-06,0.3,Self Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00194,PRD-00124,CAT-06,Bundle - Health Single #124,Bundle,2025-06-08,2025-06-29,0.3,Co-Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00195,PRD-00118,CAT-06,Loyalty Exclusive - Health Multipack 4 #118,Loyalty Exclusive,2026-01-14,2026-02-04,0.25,Vendor Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00196,PRD-00128,CAT-06,Loyalty Exclusive - Health Multipack 4 #128,Loyalty Exclusive,2025-10-16,2025-10-23,0.3,Vendor Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00197,PRD-00159,CAT-08,Price Cut - Pet Family 12 #159,Price Cut,2025-05-05,2025-05-12,0.4,Self Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00198,PRD-00058,CAT-03,Price Cut - Dairy Multipack 6 #58,Price Cut,2026-04-06,2026-04-13,0.15,Vendor Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00199,PRD-00019,CAT-01,Multibuy - Beverages Family 12 #19,Multibuy,2026-02-18,2026-02-25,0.25,Vendor Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00200,PRD-00218,CAT-10,Price Cut - General Multipack 6 #218,Price Cut,2025-06-01,2025-06-08,0.25,Vendor Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00201,PRD-00146,CAT-07,Multibuy - Household Multipack 4 #146,Multibuy,2026-02-23,2026-03-09,0.25,Vendor Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00202,PRD-00099,CAT-05,BOGO - Frozen Multipack 4 #99,BOGO,2025-12-06,2025-12-20,0.3,Self Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00203,PRD-00039,CAT-02,Multibuy - Snacks Single #39,Multibuy,2026-06-06,2026-06-13,0.1,Vendor Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00204,PRD-00127,CAT-06,Price Cut - Health Single #127,Price Cut,2026-02-21,2026-02-28,0.2,Self Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00205,PRD-00117,CAT-06,Price Cut - Health Single #117,Price Cut,2025-05-31,2025-06-14,0.35,Vendor Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00206,PRD-00038,CAT-02,Price Cut - Snacks Single #38,Price Cut,2025-07-15,2025-07-29,0.15,Vendor Funded,Pending,Category Buyer,,False
+PROMO-00207,PRD-00181,CAT-09,Price Cut - Baby Multipack 4 #181,Price Cut,2026-05-31,2026-06-07,0.1,Co-Funded,Pending,Category Buyer,,False
+PROMO-00208,PRD-00199,CAT-10,Price Cut - General Multipack 6 #199,Price Cut,2025-06-06,2025-06-20,0.1,Self Funded,Pending,Category Buyer,,False
+PROMO-00209,PRD-00125,CAT-06,BOGO - Health Single #125,BOGO,2025-10-28,2025-11-18,0.3,Self Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00210,PRD-00133,CAT-07,Loyalty Exclusive - Household Multipack 6 #133,Loyalty Exclusive,2026-06-15,2026-06-29,0.2,Self Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00211,PRD-00082,CAT-04,Bundle - Bakery Single #82,Bundle,2026-06-23,2026-06-30,0.2,Self Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00212,PRD-00188,CAT-09,Price Cut - Baby Bulk 24 #188,Price Cut,2025-03-01,2025-03-08,0.15,Vendor Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00213,PRD-00015,CAT-01,Price Cut - Beverages Multipack 4 #15,Price Cut,2025-11-30,2025-12-07,0.35,Vendor Funded,Approved,Category Buyer,Pricing Governance Board,True
+PROMO-00214,PRD-00201,CAT-10,Multibuy - General Multipack 6 #201,Multibuy,2026-07-04,2026-07-11,0.4,Vendor Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00215,PRD-00100,CAT-05,BOGO - Frozen Multipack 4 #100,BOGO,2025-06-17,2025-07-01,0.2,Vendor Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00216,PRD-00202,CAT-10,Loyalty Exclusive - General Family 12 #202,Loyalty Exclusive,2026-01-18,2026-01-25,0.2,Self Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00217,PRD-00128,CAT-06,BOGO - Health Multipack 4 #128,BOGO,2026-01-20,2026-02-03,0.25,Vendor Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00218,PRD-00211,CAT-10,Multibuy - General Family 12 #211,Multibuy,2025-06-07,2025-06-21,0.15,Self Funded,Approved,Category Buyer,Pricing Governance Board,True
+PROMO-00219,PRD-00017,CAT-01,Loyalty Exclusive - Beverages Single #17,Loyalty Exclusive,2026-05-26,2026-06-16,0.15,Vendor Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00220,PRD-00063,CAT-03,Bundle - Dairy Multipack 6 #63,Bundle,2025-11-17,2025-11-24,0.3,Self Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00221,PRD-00181,CAT-09,Bundle - Baby Multipack 4 #181,Bundle,2025-10-12,2025-10-19,0.2,Vendor Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00222,PRD-00171,CAT-08,Price Cut - Pet Multipack 6 #171,Price Cut,2025-04-09,2025-04-16,0.25,Co-Funded,Approved,Category Buyer,Pricing Governance Board,True
+PROMO-00223,PRD-00098,CAT-05,Multibuy - Frozen Multipack 4 #98,Multibuy,2025-10-02,2025-10-16,0.2,Self Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00224,PRD-00034,CAT-02,Price Cut - Snacks Single #34,Price Cut,2025-12-29,2026-01-05,0.25,Co-Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00225,PRD-00013,CAT-01,BOGO - Beverages Multipack 4 #13,BOGO,2025-06-07,2025-06-14,0.15,Co-Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00226,PRD-00078,CAT-04,Price Cut - Bakery Family 12 #78,Price Cut,2025-06-20,2025-06-27,0.2,Vendor Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00227,PRD-00187,CAT-09,Multibuy - Baby Single #187,Multibuy,2026-03-01,2026-03-22,0.2,Vendor Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00228,PRD-00195,CAT-09,Price Cut - Baby Multipack 4 #195,Price Cut,2025-09-29,2025-10-20,0.15,Self Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00229,PRD-00024,CAT-02,Bundle - Snacks Single #24,Bundle,2025-07-31,2025-08-07,0.15,Vendor Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00230,PRD-00002,CAT-01,Multibuy - Beverages Single #2,Multibuy,2025-04-28,2025-05-05,0.4,Co-Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00231,PRD-00044,CAT-02,Price Cut - Snacks Single #44,Price Cut,2025-05-30,2025-06-06,0.4,Self Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00232,PRD-00125,CAT-06,BOGO - Health Single #125,BOGO,2026-03-06,2026-03-13,0.15,Vendor Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00233,PRD-00039,CAT-02,Price Cut - Snacks Single #39,Price Cut,2026-01-07,2026-01-14,0.25,Vendor Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00234,PRD-00068,CAT-04,Multibuy - Bakery Single #68,Multibuy,2025-07-20,2025-07-27,0.15,Self Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00235,PRD-00158,CAT-08,BOGO - Pet Single #158,BOGO,2025-09-07,2025-09-21,0.1,Vendor Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00236,PRD-00220,CAT-10,Multibuy - General Single #220,Multibuy,2025-12-26,2026-01-16,0.15,Vendor Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00237,PRD-00141,CAT-07,Price Cut - Household Multipack 4 #141,Price Cut,2025-05-26,2025-06-02,0.25,Vendor Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00238,PRD-00218,CAT-10,Multibuy - General Multipack 6 #218,Multibuy,2025-05-17,2025-05-31,0.2,Self Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00239,PRD-00181,CAT-09,Price Cut - Baby Multipack 4 #181,Price Cut,2025-02-24,2025-03-03,0.2,Vendor Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00240,PRD-00130,CAT-06,Bundle - Health Single #130,Bundle,2025-10-03,2025-10-10,0.35,Self Funded,Rejected,Category Buyer,,False
+PROMO-00241,PRD-00204,CAT-10,Multibuy - General Bulk 24 #204,Multibuy,2025-05-05,2025-05-12,0.25,Self Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00242,PRD-00109,CAT-05,Price Cut - Frozen Multipack 6 #109,Price Cut,2026-06-19,2026-06-26,0.15,Self Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00243,PRD-00069,CAT-04,Bundle - Bakery Multipack 4 #69,Bundle,2025-05-15,2025-06-05,0.2,Self Funded,Approved,Category Buyer,Pricing Governance Board,True
+PROMO-00244,PRD-00094,CAT-05,Price Cut - Frozen Single #94,Price Cut,2026-06-20,2026-07-11,0.1,Self Funded,Rejected,Category Buyer,,False
+PROMO-00245,PRD-00009,CAT-01,Price Cut - Beverages Multipack 6 #9,Price Cut,2026-04-23,2026-05-07,0.15,Self Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00246,PRD-00033,CAT-02,Price Cut - Snacks Bulk 24 #33,Price Cut,2026-05-23,2026-06-06,0.15,Vendor Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00247,PRD-00073,CAT-04,Bundle - Bakery Multipack 6 #73,Bundle,2025-04-01,2025-04-08,0.3,Vendor Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00248,PRD-00212,CAT-10,Multibuy - General Single #212,Multibuy,2025-08-31,2025-09-14,0.3,Self Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00249,PRD-00165,CAT-08,Multibuy - Pet Multipack 4 #165,Multibuy,2026-04-04,2026-04-11,0.2,Vendor Funded,Approved,Category Buyer,Pricing Governance Board,True
+PROMO-00250,PRD-00148,CAT-07,Price Cut - Household Multipack 6 #148,Price Cut,2025-08-25,2025-09-08,0.1,Vendor Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00251,PRD-00217,CAT-10,Multibuy - General Single #217,Multibuy,2025-05-05,2025-05-12,0.4,Self Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00252,PRD-00210,CAT-10,Price Cut - General Single #210,Price Cut,2025-04-22,2025-04-29,0.2,Vendor Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00253,PRD-00037,CAT-02,Price Cut - Snacks Multipack 4 #37,Price Cut,2025-06-20,2025-06-27,0.2,Vendor Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00254,PRD-00133,CAT-07,Price Cut - Household Multipack 6 #133,Price Cut,2025-12-18,2026-01-01,0.2,Vendor Funded,Approved,Category Buyer,Pricing Governance Board,True
+PROMO-00255,PRD-00175,CAT-08,Loyalty Exclusive - Pet Multipack 6 #175,Loyalty Exclusive,2025-11-27,2025-12-11,0.15,Vendor Funded,Pending,Category Buyer,,False
+PROMO-00256,PRD-00105,CAT-05,BOGO - Frozen Single #105,BOGO,2026-02-14,2026-02-21,0.25,Vendor Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00257,PRD-00202,CAT-10,Multibuy - General Family 12 #202,Multibuy,2025-06-22,2025-07-06,0.3,Self Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00258,PRD-00172,CAT-08,BOGO - Pet Multipack 4 #172,BOGO,2026-01-03,2026-01-10,0.1,Self Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00259,PRD-00129,CAT-06,Bundle - Health Bulk 24 #129,Bundle,2026-04-15,2026-05-06,0.25,Self Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00260,PRD-00029,CAT-02,Price Cut - Snacks Family 12 #29,Price Cut,2026-02-23,2026-03-09,0.3,Self Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00261,PRD-00089,CAT-05,Price Cut - Frozen Single #89,Price Cut,2025-04-01,2025-04-22,0.4,Vendor Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00262,PRD-00022,CAT-01,Bundle - Beverages Multipack 6 #22,Bundle,2025-02-08,2025-02-15,0.15,Vendor Funded,Approved,Category Buyer,Pricing Governance Board,True
+PROMO-00263,PRD-00188,CAT-09,Price Cut - Baby Bulk 24 #188,Price Cut,2025-03-04,2025-03-25,0.15,Vendor Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00264,PRD-00079,CAT-04,Loyalty Exclusive - Bakery Single #79,Loyalty Exclusive,2025-02-07,2025-02-28,0.3,Vendor Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00265,PRD-00185,CAT-09,Multibuy - Baby Single #185,Multibuy,2026-02-02,2026-02-09,0.25,Self Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00266,PRD-00204,CAT-10,Multibuy - General Bulk 24 #204,Multibuy,2026-06-01,2026-06-15,0.3,Self Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00267,PRD-00138,CAT-07,Price Cut - Household Single #138,Price Cut,2025-02-24,2025-03-10,0.2,Co-Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00268,PRD-00017,CAT-01,Multibuy - Beverages Single #17,Multibuy,2025-05-09,2025-05-23,0.1,Co-Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00269,PRD-00003,CAT-01,Price Cut - Beverages Multipack 6 #3,Price Cut,2026-03-31,2026-04-21,0.1,Vendor Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00270,PRD-00220,CAT-10,Price Cut - General Single #220,Price Cut,2025-12-20,2025-12-27,0.2,Vendor Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00271,PRD-00087,CAT-04,Price Cut - Bakery Family 12 #87,Price Cut,2025-12-12,2025-12-19,0.25,Self Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00272,PRD-00045,CAT-03,Loyalty Exclusive - Dairy Multipack 6 #45,Loyalty Exclusive,2025-02-01,2025-02-08,0.25,Vendor Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00273,PRD-00188,CAT-09,Loyalty Exclusive - Baby Bulk 24 #188,Loyalty Exclusive,2026-03-24,2026-03-31,0.3,Vendor Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00274,PRD-00043,CAT-02,Bundle - Snacks Single #43,Bundle,2026-02-11,2026-02-18,0.15,Self Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00275,PRD-00080,CAT-04,Bundle - Bakery Bulk 24 #80,Bundle,2025-10-16,2025-10-30,0.3,Self Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00276,PRD-00086,CAT-04,Price Cut - Bakery Multipack 4 #86,Price Cut,2026-02-26,2026-03-05,0.15,Vendor Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00277,PRD-00136,CAT-07,BOGO - Household Multipack 4 #136,BOGO,2025-03-20,2025-03-27,0.2,Self Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00278,PRD-00127,CAT-06,BOGO - Health Single #127,BOGO,2025-08-27,2025-09-10,0.25,Vendor Funded,Approved,Category Buyer,Pricing Governance Board,True
+PROMO-00279,PRD-00203,CAT-10,Multibuy - General Single #203,Multibuy,2026-03-08,2026-03-15,0.15,Co-Funded,Approved,Category Buyer,Pricing Governance Board,True
+PROMO-00280,PRD-00103,CAT-05,BOGO - Frozen Multipack 6 #103,BOGO,2026-02-24,2026-03-03,0.2,Self Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00281,PRD-00033,CAT-02,Price Cut - Snacks Bulk 24 #33,Price Cut,2026-05-21,2026-05-28,0.1,Self Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00282,PRD-00133,CAT-07,Multibuy - Household Multipack 6 #133,Multibuy,2025-06-07,2025-06-14,0.35,Vendor Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00283,PRD-00047,CAT-03,Price Cut - Dairy Multipack 6 #47,Price Cut,2026-05-18,2026-05-25,0.1,Self Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00284,PRD-00118,CAT-06,Multibuy - Health Multipack 4 #118,Multibuy,2026-05-18,2026-05-25,0.1,Co-Funded,Pending,Category Buyer,,False
+PROMO-00285,PRD-00162,CAT-08,Price Cut - Pet Single #162,Price Cut,2025-04-02,2025-04-16,0.25,Self Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00286,PRD-00039,CAT-02,Multibuy - Snacks Single #39,Multibuy,2026-01-05,2026-01-12,0.15,Vendor Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00287,PRD-00162,CAT-08,Price Cut - Pet Single #162,Price Cut,2025-04-22,2025-04-29,0.15,Self Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00288,PRD-00107,CAT-05,Price Cut - Frozen Multipack 6 #107,Price Cut,2026-03-14,2026-03-21,0.2,Self Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00289,PRD-00189,CAT-09,Bundle - Baby Multipack 6 #189,Bundle,2025-06-17,2025-07-01,0.15,Self Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00290,PRD-00010,CAT-01,Price Cut - Beverages Single #10,Price Cut,2026-03-26,2026-04-09,0.4,Self Funded,Rejected,Category Buyer,,False
+PROMO-00291,PRD-00065,CAT-03,Price Cut - Dairy Single #65,Price Cut,2025-10-15,2025-11-05,0.2,Vendor Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00292,PRD-00122,CAT-06,Price Cut - Health Family 12 #122,Price Cut,2025-05-20,2025-05-27,0.25,Vendor Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00293,PRD-00204,CAT-10,Multibuy - General Bulk 24 #204,Multibuy,2025-12-06,2025-12-13,0.35,Vendor Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00294,PRD-00036,CAT-02,BOGO - Snacks Multipack 4 #36,BOGO,2026-02-26,2026-03-12,0.4,Co-Funded,Pending,Category Buyer,,False
+PROMO-00295,PRD-00066,CAT-03,Loyalty Exclusive - Dairy Multipack 4 #66,Loyalty Exclusive,2025-11-22,2025-11-29,0.2,Co-Funded,Rejected,Category Buyer,,False
+PROMO-00296,PRD-00097,CAT-05,BOGO - Frozen Family 12 #97,BOGO,2025-09-14,2025-09-28,0.2,Vendor Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00297,PRD-00173,CAT-08,Price Cut - Pet Single #173,Price Cut,2025-07-06,2025-07-13,0.25,Vendor Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00298,PRD-00147,CAT-07,Bundle - Household Single #147,Bundle,2025-01-26,2025-02-02,0.15,Self Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00299,PRD-00111,CAT-06,Price Cut - Health Multipack 6 #111,Price Cut,2026-01-09,2026-01-23,0.2,Self Funded,Approved,Category Buyer,Pricing Governance Board,False
+PROMO-00300,PRD-00114,CAT-06,Loyalty Exclusive - Health Single #114,Loyalty Exclusive,2026-05-28,2026-06-18,0.15,Self Funded,Approved,Category Buyer,Pricing Governance Board,False
